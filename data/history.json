@@ -1,0 +1,4955 @@
+{
+  "entries": [
+    {
+      "date": "2026-08-07",
+      "saved_at": "2026-08-07T10:06:41",
+      "signals": [
+        {
+          "coin_id": "cardano",
+          "symbol": "ADA",
+          "name": "Cardano",
+          "action": "BUY",
+          "entry": 0.201731,
+          "sl": 0.18559252,
+          "tp1": 0.21181755,
+          "tp2": 0.22190410000000002,
+          "confidence": 82
+        },
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "BUY",
+          "entry": 0.095889,
+          "sl": 0.08821788000000001,
+          "tp1": 0.10068345000000001,
+          "tp2": 0.10547790000000001,
+          "confidence": 77
+        },
+        {
+          "coin_id": "pudgy-penguins",
+          "symbol": "PENGU",
+          "name": "Pudgy Penguins",
+          "action": "SELL",
+          "entry": 0.00604454,
+          "sl": 0.0065281032000000004,
+          "tp1": 0.005742313,
+          "tp2": 0.005440086,
+          "confidence": 77
+        },
+        {
+          "coin_id": "plasma",
+          "symbol": "XPL",
+          "name": "Plasma",
+          "action": "BUY",
+          "entry": 0.077121,
+          "sl": 0.07095132,
+          "tp1": 0.08097705,
+          "tp2": 0.0848331,
+          "confidence": 77
+        },
+        {
+          "coin_id": "eigenlayer",
+          "symbol": "EIGEN",
+          "name": "EigenCloud (prev. EigenLayer)",
+          "action": "SELL",
+          "entry": 0.177904,
+          "sl": 0.19213632000000003,
+          "tp1": 0.1690088,
+          "tp2": 0.16011360000000002,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "date": "2026-08-08",
+      "session": "PAGI",
+      "saved_at": "2026-08-08T08:41:35+07:00",
+      "signals": [
+        {
+          "coin_id": "kaito",
+          "symbol": "KAITO",
+          "name": "KAITO",
+          "action": "SELL",
+          "entry": 0.817503,
+          "sl": 0.8333283110876735,
+          "tp1": 0.7964025852164354,
+          "tp2": 0.785852377824653,
+          "confidence": 69
+        },
+        {
+          "coin_id": "cysic",
+          "symbol": "CYS",
+          "name": "Cysic",
+          "action": "BUY",
+          "entry": 0.967597,
+          "sl": 0.935223788705866,
+          "tp1": 1.0107612817255123,
+          "tp2": 1.0323434225882682,
+          "confidence": 63
+        },
+        {
+          "coin_id": "talus",
+          "symbol": "US",
+          "name": "Talus",
+          "action": "SELL",
+          "entry": 0.051296,
+          "sl": 0.0523931187190829,
+          "tp1": 0.0498331750412228,
+          "tp2": 0.04910176256183421,
+          "confidence": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-08-08",
+      "session": "MALAM",
+      "saved_at": "2026-08-08T19:56:21+07:00",
+      "signals": [
+        {
+          "coin_id": "pudgy-penguins",
+          "symbol": "PENGU",
+          "name": "Pudgy Penguins",
+          "action": "BUY",
+          "entry": 0.00622146,
+          "sl": 0.006181440173654316,
+          "tp1": 0.006274819768460912,
+          "tp2": 0.006301499652691368,
+          "confidence": 69
+        }
+      ]
+    },
+    {
+      "date": "2026-08-09",
+      "session": "PAGI",
+      "saved_at": "2026-08-09T08:59:07+07:00",
+      "signals": [
+        {
+          "coin_id": "cash-cat",
+          "symbol": "CASHCAT",
+          "name": "Cash Cat",
+          "action": "BUY",
+          "entry": 0.123277,
+          "sl": 0.11807228571359138,
+          "tp1": 0.1302166190485448,
+          "tp2": 0.13368642857281723,
+          "confidence": 69
+        },
+        {
+          "coin_id": "cysic",
+          "symbol": "CYS",
+          "name": "Cysic",
+          "action": "BUY",
+          "entry": 0.845794,
+          "sl": 0.789394530872857,
+          "tp1": 0.9209932921695241,
+          "tp2": 0.9585929382542862,
+          "confidence": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-08-09",
+      "session": "MALAM",
+      "saved_at": "2026-08-09T20:00:06+07:00",
+      "signals": [
+        {
+          "coin_id": "curve-dao-token",
+          "symbol": "CRV",
+          "name": "Curve DAO",
+          "action": "BUY",
+          "entry": 0.238456,
+          "sl": 0.23619058004799856,
+          "tp1": 0.24147655993600192,
+          "tp2": 0.24298683990400288,
+          "confidence": 69
+        },
+        {
+          "coin_id": "bittensor",
+          "symbol": "TAO",
+          "name": "Bittensor",
+          "action": "BUY",
+          "entry": 206.1,
+          "sl": 204.306193158094,
+          "tp1": 208.49174245587466,
+          "tp2": 209.687613683812,
+          "confidence": 69
+        },
+        {
+          "coin_id": "pump-fun",
+          "symbol": "PUMP",
+          "name": "Pump.fun",
+          "action": "BUY",
+          "entry": 0.00259446,
+          "sl": 0.002559836393011485,
+          "tp1": 0.0026406248093180196,
+          "tp2": 0.002663707213977029,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "date": "2026-08-10",
+      "session": "PAGI",
+      "saved_at": "2026-08-10T09:01:50+07:00",
+      "signals": [
+        {
+          "coin_id": "cash-cat",
+          "symbol": "CASHCAT",
+          "name": "Cash Cat",
+          "action": "BUY",
+          "entry": 0.139247,
+          "sl": 0.13300268894611517,
+          "tp1": 0.14757274807184648,
+          "tp2": 0.1517356221077697,
+          "confidence": 63
+        },
+        {
+          "coin_id": "talus",
+          "symbol": "US",
+          "name": "Talus",
+          "action": "SELL",
+          "entry": 0.04435965,
+          "sl": 0.046002169253712234,
+          "tp1": 0.042169624328383684,
+          "tp2": 0.04107461149257553,
+          "confidence": 69
+        },
+        {
+          "coin_id": "pudgy-penguins",
+          "symbol": "PENGU",
+          "name": "Pudgy Penguins",
+          "action": "BUY",
+          "entry": 0.00659635,
+          "sl": 0.006494550310361538,
+          "tp1": 0.00673208291951795,
+          "tp2": 0.0067999493792769245,
+          "confidence": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-08-10",
+      "session": "MALAM",
+      "saved_at": "2026-08-10T20:18:10+07:00",
+      "signals": [
+        {
+          "coin_id": "cash-cat",
+          "symbol": "CASHCAT",
+          "name": "Cash Cat",
+          "action": "BUY",
+          "entry": 0.153209,
+          "sl": 0.14666878604604922,
+          "tp1": 0.16192928527193443,
+          "tp2": 0.16628942790790163,
+          "confidence": 63
+        },
+        {
+          "coin_id": "cysic",
+          "symbol": "CYS",
+          "name": "Cysic",
+          "action": "BUY",
+          "entry": 1.31,
+          "sl": 1.2351605810504842,
+          "tp1": 1.4097858919326878,
+          "tp2": 1.4596788378990315,
+          "confidence": 63
+        },
+        {
+          "coin_id": "hash-2",
+          "symbol": "HASH",
+          "name": "Provenance Blockchain",
+          "action": "SELL",
+          "entry": 0.00635999,
+          "sl": 0.006708593315504474,
+          "tp1": 0.005895185579327368,
+          "tp2": 0.005662783368991052,
+          "confidence": 63
+        },
+        {
+          "coin_id": "audiera",
+          "symbol": "BEAT",
+          "name": "Audiera",
+          "action": "SELL",
+          "entry": 2.44,
+          "sl": 2.583452021054708,
+          "tp1": 2.2487306385937225,
+          "tp2": 2.1530959578905833,
+          "confidence": 69
+        }
+      ]
+    },
+    {
+      "date": "2026-08-11",
+      "session": "PAGI",
+      "saved_at": "2026-08-11T08:59:13+07:00",
+      "signals": [
+        {
+          "coin_id": "audiera",
+          "symbol": "BEAT",
+          "name": "Audiera",
+          "action": "SELL",
+          "entry": 1.3,
+          "sl": 1.4863342200883825,
+          "tp1": 1.0515543732154904,
+          "tp2": 0.9273315598232355,
+          "confidence": 69
+        },
+        {
+          "coin_id": "kaito",
+          "symbol": "KAITO",
+          "name": "KAITO",
+          "action": "SELL",
+          "entry": 0.662425,
+          "sl": 0.6713141508217014,
+          "tp1": 0.6505727989043981,
+          "tp2": 0.6446466983565973,
+          "confidence": 63
+        },
+        {
+          "coin_id": "convex-finance",
+          "symbol": "CVX",
+          "name": "Convex Finance",
+          "action": "BUY",
+          "entry": 1.75,
+          "sl": 1.7193750550721627,
+          "tp1": 1.790833259903783,
+          "tp2": 1.8112498898556748,
+          "confidence": 69
+        },
+        {
+          "coin_id": "kinesis-silver",
+          "symbol": "KAG",
+          "name": "Kinesis Silver",
+          "action": "BUY",
+          "entry": 63.13,
+          "sl": 61.281345179171694,
+          "tp1": 65.59487309443774,
+          "tp2": 66.82730964165661,
+          "confidence": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-08-11",
+      "session": "MALAM",
+      "saved_at": "2026-08-11T20:15:06+07:00",
+      "signals": [
+        {
+          "coin_id": "cysic",
+          "symbol": "CYS",
+          "name": "Cysic",
+          "action": "BUY",
+          "entry": 1.45,
+          "sl": 1.4003397333989867,
+          "tp1": 1.516213688801351,
+          "tp2": 1.5493205332020266,
+          "confidence": 63
+        },
+        {
+          "coin_id": "fetch-ai",
+          "symbol": "FET",
+          "name": "Artificial Superintelligence Alliance",
+          "action": "SELL",
+          "entry": 0.134442,
+          "sl": 0.1350171115600473,
+          "tp1": 0.1336751845866036,
+          "tp2": 0.1332917768799054,
+          "confidence": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-08-12",
+      "session": "PAGI",
+      "saved_at": "2026-08-12T09:12:08+07:00",
+      "signals": [
+        {
+          "coin_id": "velvet",
+          "symbol": "VELVET",
+          "name": "Velvet",
+          "action": "BUY",
+          "entry": 0.621335,
+          "sl": 0.5787906780945757,
+          "tp1": 0.6780607625405656,
+          "tp2": 0.7064236438108484,
+          "confidence": 69
+        },
+        {
+          "coin_id": "holoworld",
+          "symbol": "HOLO",
+          "name": "Holoworld",
+          "action": "BUY",
+          "entry": 0.094784,
+          "sl": 0.09113440657379077,
+          "tp1": 0.09965012456827897,
+          "tp2": 0.10208318685241845,
+          "confidence": 69
+        },
+        {
+          "coin_id": "kaito",
+          "symbol": "KAITO",
+          "name": "KAITO",
+          "action": "SELL",
+          "entry": 0.628828,
+          "sl": 0.6369015291413191,
+          "tp1": 0.6180632944782413,
+          "tp2": 0.6126809417173619,
+          "confidence": 63
+        },
+        {
+          "coin_id": "curve-dao-token",
+          "symbol": "CRV",
+          "name": "Curve DAO",
+          "action": "BUY",
+          "entry": 0.276301,
+          "sl": 0.27285353220478265,
+          "tp1": 0.2808976237269565,
+          "tp2": 0.2831959355904347,
+          "confidence": 69
+        },
+        {
+          "coin_id": "worldcoin-wld",
+          "symbol": "WLD",
+          "name": "Worldcoin",
+          "action": "BUY",
+          "entry": 0.343217,
+          "sl": 0.3394771410882353,
+          "tp1": 0.3482034785490196,
+          "tp2": 0.35069671782352946,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "date": "2026-08-12",
+      "session": "MALAM",
+      "saved_at": "2026-08-12T20:16:45+07:00",
+      "signals": [
+        {
+          "coin_id": "cysic",
+          "symbol": "CYS",
+          "name": "Cysic",
+          "action": "BUY",
+          "entry": 1.54,
+          "sl": 1.4550090955736732,
+          "tp1": 1.653321205901769,
+          "tp2": 1.7099818088526537,
+          "confidence": 69
+        },
+        {
+          "coin_id": "uniswap",
+          "symbol": "UNI",
+          "name": "Uniswap",
+          "action": "SELL",
+          "entry": 3.56,
+          "sl": 3.608361040988655,
+          "tp1": 3.4955186120151267,
+          "tp2": 3.46327791802269,
+          "confidence": 63
+        },
+        {
+          "coin_id": "bonk",
+          "symbol": "BONK",
+          "name": "Bonk",
+          "action": "SELL",
+          "entry": 2.25e-06,
+          "sl": 2.270653329216554e-06,
+          "tp1": 2.222462227711262e-06,
+          "tp2": 2.208693341566893e-06,
+          "confidence": 63
+        },
+        {
+          "coin_id": "virtual-protocol",
+          "symbol": "VIRTUAL",
+          "name": "Virtuals Protocol",
+          "action": "BUY",
+          "entry": 0.569448,
+          "sl": 0.562564114875175,
+          "tp1": 0.5786265134997666,
+          "tp2": 0.5832157702496499,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "date": "2026-08-13",
+      "session": "PAGI",
+      "saved_at": "2026-08-13T09:11:59+07:00",
+      "signals": [
+        {
+          "coin_id": "apriori",
+          "symbol": "APR",
+          "name": "aPriori",
+          "action": "BUY",
+          "entry": 0.573047,
+          "sl": 0.5175884088581575,
+          "tp1": 0.6469917881891233,
+          "tp2": 0.6839641822836849,
+          "confidence": 69
+        },
+        {
+          "coin_id": "audiera",
+          "symbol": "BEAT",
+          "name": "Audiera",
+          "action": "SELL",
+          "entry": 0.92506,
+          "sl": 1.0214453221076703,
+          "tp1": 0.7965462371897729,
+          "tp2": 0.7322893557846595,
+          "confidence": 63
+        },
+        {
+          "coin_id": "uniswap",
+          "symbol": "UNI",
+          "name": "Uniswap",
+          "action": "SELL",
+          "entry": 3.54,
+          "sl": 3.577126003463123,
+          "tp1": 3.4904986620491694,
+          "tp2": 3.465747993073754,
+          "confidence": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-08-14",
+      "session": "PAGI",
+      "saved_at": "2026-08-14T11:48:44+07:00",
+      "signals": [
+        {
+          "coin_id": "pump-fun",
+          "symbol": "PUMP",
+          "name": "Pump.fun",
+          "action": "BUY",
+          "entry": 0.00290472,
+          "sl": 0.0028562885771137255,
+          "tp1": 0.0029692952305150327,
+          "tp2": 0.0030015828457725493,
+          "confidence": 63
+        },
+        {
+          "coin_id": "akedo",
+          "symbol": "AKE",
+          "name": "Akedo",
+          "action": "BUY",
+          "entry": 0.00772501,
+          "sl": 0.007169153719096252,
+          "tp1": 0.008466151707871662,
+          "tp2": 0.008836722561807495,
+          "confidence": 63
+        },
+        {
+          "coin_id": "audiera",
+          "symbol": "BEAT",
+          "name": "Audiera",
+          "action": "SELL",
+          "entry": 0.859029,
+          "sl": 0.8967763781308622,
+          "tp1": 0.8086991624921839,
+          "tp2": 0.7835342437382757,
+          "confidence": 63
+        },
+        {
+          "coin_id": "uniswap",
+          "symbol": "UNI",
+          "name": "Uniswap",
+          "action": "SELL",
+          "entry": 3.47,
+          "sl": 3.496919203419636,
+          "tp1": 3.4341077287738195,
+          "tp2": 3.416161593160729,
+          "confidence": 63
+        },
+        {
+          "coin_id": "fgrs-figure-tokenized-stock",
+          "symbol": "FGRS",
+          "name": "FGRS (Figure Tokenized Stock)",
+          "action": "BUY",
+          "entry": 32.34,
+          "sl": 30.93923425755112,
+          "tp1": 34.207687656598516,
+          "tp2": 35.14153148489777,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "date": "2026-08-14",
+      "session": "MALAM",
+      "saved_at": "2026-08-14T17:03:08+07:00",
+      "signals": [
+        {
+          "coin_id": "uniswap",
+          "symbol": "UNI",
+          "name": "Uniswap",
+          "action": "SELL",
+          "entry": 3.43,
+          "sl": 3.4578556849055273,
+          "tp1": 3.3928590867926305,
+          "tp2": 3.3742886301889454,
+          "confidence": 69
+        },
+        {
+          "coin_id": "humanity",
+          "symbol": "H",
+          "name": "Humanity",
+          "action": "BUY",
+          "entry": 0.109716,
+          "sl": 0.105656206115965,
+          "tp1": 0.11512905851204665,
+          "tp2": 0.11783558776806996,
+          "confidence": 63
+        },
+        {
+          "coin_id": "audiera",
+          "symbol": "BEAT",
+          "name": "Audiera",
+          "action": "SELL",
+          "entry": 0.639675,
+          "sl": 0.6840909034949519,
+          "tp1": 0.580453795340064,
+          "tp2": 0.550843193010096,
+          "confidence": 63
+        },
+        {
+          "coin_id": "virtual-protocol",
+          "symbol": "VIRTUAL",
+          "name": "Virtuals Protocol",
+          "action": "SELL",
+          "entry": 0.565019,
+          "sl": 0.5712068971212336,
+          "tp1": 0.5567684705050219,
+          "tp2": 0.5526432057575329,
+          "confidence": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-08-15",
+      "session": "PAGI",
+      "saved_at": "2026-08-15T10:39:59+07:00",
+      "signals": [
+        {
+          "coin_id": "doublezero",
+          "symbol": "2Z",
+          "name": "DoubleZero",
+          "action": "SELL",
+          "entry": 0.050133,
+          "sl": 0.05141929457311385,
+          "tp1": 0.04841794056918152,
+          "tp2": 0.04756041085377228,
+          "confidence": 63
+        },
+        {
+          "coin_id": "velvet",
+          "symbol": "VELVET",
+          "name": "Velvet",
+          "action": "BUY",
+          "entry": 1.059,
+          "sl": 1.011394322824879,
+          "tp1": 1.1224742362334947,
+          "tp2": 1.1542113543502421,
+          "confidence": 63
+        },
+        {
+          "coin_id": "pieverse",
+          "symbol": "PIEVERSE",
+          "name": "Pieverse",
+          "action": "BUY",
+          "entry": 0.829833,
+          "sl": 0.8148754422189769,
+          "tp1": 0.8497764103746975,
+          "tp2": 0.8597481155620463,
+          "confidence": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-08-15",
+      "session": "MALAM",
+      "saved_at": "2026-08-15T16:26:25+07:00",
+      "signals": [
+        {
+          "coin_id": "doublezero",
+          "symbol": "2Z",
+          "name": "DoubleZero",
+          "action": "SELL",
+          "entry": 0.04940758,
+          "sl": 0.050472952349469705,
+          "tp1": 0.04798708353404039,
+          "tp2": 0.04727683530106058,
+          "confidence": 63
+        },
+        {
+          "coin_id": "ether-fi",
+          "symbol": "ETHFI",
+          "name": "Ether.fi",
+          "action": "BUY",
+          "entry": 0.47895,
+          "sl": 0.47105267008245666,
+          "tp1": 0.4894797732233911,
+          "tp2": 0.4947446598350867,
+          "confidence": 69
+        },
+        {
+          "coin_id": "humanity",
+          "symbol": "H",
+          "name": "Humanity",
+          "action": "BUY",
+          "entry": 0.133143,
+          "sl": 0.12956535563634777,
+          "tp1": 0.13791319248486963,
+          "tp2": 0.14029828872730446,
+          "confidence": 69
+        },
+        {
+          "coin_id": "jito-governance-token",
+          "symbol": "JTO",
+          "name": "Jito",
+          "action": "BUY",
+          "entry": 0.587652,
+          "sl": 0.5801570849217718,
+          "tp1": 0.5976452201043042,
+          "tp2": 0.6026418301564564,
+          "confidence": 69
+        }
+      ]
+    },
+    {
+      "date": "2026-08-16",
+      "session": "PAGI",
+      "saved_at": "2026-08-16T10:49:31+07:00",
+      "signals": [
+        {
+          "coin_id": "ether-fi",
+          "symbol": "ETHFI",
+          "name": "Ether.fi",
+          "action": "BUY",
+          "entry": 0.478233,
+          "sl": 0.47109721180355923,
+          "tp1": 0.4853687881964408,
+          "tp2": 0.48893668229466114,
+          "confidence": 69
+        },
+        {
+          "coin_id": "doublezero",
+          "symbol": "2Z",
+          "name": "DoubleZero",
+          "action": "SELL",
+          "entry": 0.04811133,
+          "sl": 0.04935869968876175,
+          "tp1": 0.046863960311238254,
+          "tp2": 0.046240275466857376,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "date": "2026-08-16",
+      "session": "MALAM",
+      "saved_at": "2026-08-16T16:28:11+07:00",
+      "signals": [
+        {
+          "coin_id": "cash-cat",
+          "symbol": "CASHCAT",
+          "name": "Cash Cat",
+          "action": "BUY",
+          "entry": 0.122456,
+          "sl": 0.1181189456300633,
+          "tp1": 0.12679305436993668,
+          "tp2": 0.12896158155490503,
+          "confidence": 76
+        },
+        {
+          "coin_id": "genius-3",
+          "symbol": "GENIUS",
+          "name": "Genius",
+          "action": "BUY",
+          "entry": 0.375923,
+          "sl": 0.37123341845204944,
+          "tp1": 0.3806125815479506,
+          "tp2": 0.38295737232192584,
+          "confidence": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-08-17",
+      "session": "PAGI",
+      "saved_at": "2026-08-17T10:51:34+07:00",
+      "signals": [
+        {
+          "coin_id": "curve-dao-token",
+          "symbol": "CRV",
+          "name": "Curve DAO",
+          "action": "BUY",
+          "entry": 0.250824,
+          "sl": 0.24764854844971954,
+          "tp1": 0.2539994515502805,
+          "tp2": 0.2555871773254207,
+          "confidence": 69
+        }
+      ]
+    },
+    {
+      "date": "2026-08-17",
+      "session": "MALAM",
+      "saved_at": "2026-08-17T16:42:16+07:00",
+      "signals": [
+        {
+          "coin_id": "cash-cat",
+          "symbol": "CASHCAT",
+          "name": "Cash Cat",
+          "action": "SELL",
+          "entry": 0.102886,
+          "sl": 0.10728364656322392,
+          "tp1": 0.09848835343677609,
+          "tp2": 0.09628953015516414,
+          "confidence": 69
+        },
+        {
+          "coin_id": "fetch-ai",
+          "symbol": "FET",
+          "name": "Artificial Superintelligence Alliance",
+          "action": "SELL",
+          "entry": 0.119574,
+          "sl": 0.12138928830136496,
+          "tp1": 0.11812176935890803,
+          "tp2": 0.11739565403836205,
+          "confidence": 69
+        },
+        {
+          "coin_id": "cap-4",
+          "symbol": "CAP",
+          "name": "Cap",
+          "action": "BUY",
+          "entry": 0.067203,
+          "sl": 0.06516959369092908,
+          "tp1": 0.06923640630907092,
+          "tp2": 0.07025310946360638,
+          "confidence": 63
+        },
+        {
+          "coin_id": "worldcoin-wld",
+          "symbol": "WLD",
+          "name": "Worldcoin",
+          "action": "BUY",
+          "entry": 0.359832,
+          "sl": 0.3544001292072575,
+          "tp1": 0.3652638707927425,
+          "tp2": 0.3679798061891137,
+          "confidence": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-08-18",
+      "session": "PAGI",
+      "saved_at": "2026-08-18T10:45:54+07:00",
+      "signals": [
+        {
+          "coin_id": "filecoin",
+          "symbol": "FIL",
+          "name": "Filecoin",
+          "action": "SELL",
+          "entry": 0.618653,
+          "sl": 0.6317284091381232,
+          "tp1": 0.6081926726895014,
+          "tp2": 0.6029625090342522,
+          "confidence": 69
+        },
+        {
+          "coin_id": "optimism",
+          "symbol": "OP",
+          "name": "Optimism",
+          "action": "SELL",
+          "entry": 0.081336,
+          "sl": 0.08241167808050308,
+          "tp1": 0.08047545753559755,
+          "tp2": 0.08004518630339633,
+          "confidence": 69
+        },
+        {
+          "coin_id": "fetch-ai",
+          "symbol": "FET",
+          "name": "Artificial Superintelligence Alliance",
+          "action": "SELL",
+          "entry": 0.120467,
+          "sl": 0.12250756493673838,
+          "tp1": 0.11883454805060929,
+          "tp2": 0.11801832207591395,
+          "confidence": 69
+        },
+        {
+          "coin_id": "kaia",
+          "symbol": "KAIA",
+          "name": "Kaia",
+          "action": "SELL",
+          "entry": 0.02252526,
+          "sl": 0.022965583174198292,
+          "tp1": 0.022173001460641363,
+          "tp2": 0.021996872190962045,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "date": "2026-08-18",
+      "session": "MALAM",
+      "saved_at": "2026-08-18T23:41:58+07:00",
+      "signals": [
+        {
+          "coin_id": "gnosis",
+          "symbol": "GNO",
+          "name": "Gnosis",
+          "action": "BUY",
+          "entry": 108.65,
+          "sl": 107.63822861440555,
+          "tp1": 109.66177138559446,
+          "tp2": 110.16765707839168,
+          "confidence": 76
+        },
+        {
+          "coin_id": "fetch-ai",
+          "symbol": "FET",
+          "name": "Artificial Superintelligence Alliance",
+          "action": "SELL",
+          "entry": 0.120895,
+          "sl": 0.1224226875938173,
+          "tp1": 0.11967284992494616,
+          "tp2": 0.11906177488741923,
+          "confidence": 63
+        },
+        {
+          "coin_id": "goplus-security",
+          "symbol": "GPS",
+          "name": "GoPlus Security",
+          "action": "BUY",
+          "entry": 0.017887,
+          "sl": 0.01701019676832139,
+          "tp1": 0.018588442585342885,
+          "tp2": 0.01893916387801433,
+          "confidence": 63
+        },
+        {
+          "coin_id": "injective-protocol",
+          "symbol": "INJ",
+          "name": "Injective",
+          "action": "SELL",
+          "entry": 4.05,
+          "sl": 4.08857490423474,
+          "tp1": 4.01142509576526,
+          "tp2": 3.9921376436478897,
+          "confidence": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-08-19",
+      "session": "PAGI",
+      "saved_at": "2026-08-19T10:47:14+07:00",
+      "signals": [
+        {
+          "coin_id": "ribbita-by-virtuals",
+          "symbol": "TIBBIR",
+          "name": "Ribbita by Virtuals",
+          "action": "BUY",
+          "entry": 0.223892,
+          "sl": 0.21404662880493472,
+          "tp1": 0.23176829695605222,
+          "tp2": 0.23570644543407834,
+          "confidence": 76
+        },
+        {
+          "coin_id": "meteora",
+          "symbol": "MET",
+          "name": "Meteora",
+          "action": "BUY",
+          "entry": 0.17572,
+          "sl": 0.17296379333773299,
+          "tp1": 0.178476206662267,
+          "tp2": 0.1798543099934005,
+          "confidence": 82
+        },
+        {
+          "coin_id": "worldcoin-wld",
+          "symbol": "WLD",
+          "name": "Worldcoin",
+          "action": "SELL",
+          "entry": 0.316303,
+          "sl": 0.3205158143720754,
+          "tp1": 0.3120901856279246,
+          "tp2": 0.3099837784418869,
+          "confidence": 69
+        }
+      ]
+    },
+    {
+      "date": "2026-08-19",
+      "session": "MALAM",
+      "saved_at": "2026-08-19T16:35:22+07:00",
+      "signals": [
+        {
+          "coin_id": "bitway",
+          "symbol": "BTW",
+          "name": "Bitway",
+          "action": "BUY",
+          "entry": 0.714195,
+          "sl": 0.6522152112557306,
+          "tp1": 0.7637788309954157,
+          "tp2": 0.7885707464931234,
+          "confidence": 76
+        },
+        {
+          "coin_id": "gnosis",
+          "symbol": "GNO",
+          "name": "Gnosis",
+          "action": "BUY",
+          "entry": 112.41,
+          "sl": 109.307338182269,
+          "tp1": 115.51266181773099,
+          "tp2": 117.06399272659647,
+          "confidence": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-08-20",
+      "session": "PAGI",
+      "saved_at": "2026-08-20T10:47:49+07:00",
+      "signals": [
+        {
+          "coin_id": "pump-fun",
+          "symbol": "PUMP",
+          "name": "Pump.fun",
+          "action": "BUY",
+          "entry": 0.00329892,
+          "sl": 0.0031759233360201624,
+          "tp1": 0.00339731733118387,
+          "tp2": 0.003446515996775805,
+          "confidence": 76
+        },
+        {
+          "coin_id": "venice-token",
+          "symbol": "VVV",
+          "name": "Venice Token",
+          "action": "BUY",
+          "entry": 14.36,
+          "sl": 14.025068190920976,
+          "tp1": 14.694931809079023,
+          "tp2": 14.862397713618536,
+          "confidence": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-08-20",
+      "session": "MALAM",
+      "saved_at": "2026-08-20T16:35:50+07:00",
+      "signals": [
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "BUY",
+          "entry": 0.096741,
+          "sl": 0.09437510674500157,
+          "tp1": 0.09863371460399874,
+          "tp2": 0.0995800719059981,
+          "confidence": 76
+        },
+        {
+          "coin_id": "fetch-ai",
+          "symbol": "FET",
+          "name": "Artificial Superintelligence Alliance",
+          "action": "BUY",
+          "entry": 0.133397,
+          "sl": 0.13091708431683335,
+          "tp1": 0.13587691568316662,
+          "tp2": 0.13711687352474994,
+          "confidence": 82
+        },
+        {
+          "coin_id": "pendle",
+          "symbol": "PENDLE",
+          "name": "Pendle",
+          "action": "BUY",
+          "entry": 1.48,
+          "sl": 1.452119798624774,
+          "tp1": 1.507880201375226,
+          "tp2": 1.5218203020628391,
+          "confidence": 69
+        }
+      ]
+    },
+    {
+      "date": "2026-08-21",
+      "session": "PAGI",
+      "saved_at": "2026-08-21T10:51:15+07:00",
+      "signals": [
+        {
+          "coin_id": "plasma",
+          "symbol": "XPL",
+          "name": "Plasma",
+          "action": "BUY",
+          "entry": 0.092792,
+          "sl": 0.09003097411926363,
+          "tp1": 0.0950008207045891,
+          "tp2": 0.09610523105688365,
+          "confidence": 76
+        },
+        {
+          "coin_id": "curve-dao-token",
+          "symbol": "CRV",
+          "name": "Curve DAO",
+          "action": "BUY",
+          "entry": 0.318916,
+          "sl": 0.30501512169530487,
+          "tp1": 0.33003670264375606,
+          "tp2": 0.3355970539656341,
+          "confidence": 76
+        },
+        {
+          "coin_id": "bitway",
+          "symbol": "BTW",
+          "name": "Bitway",
+          "action": "BUY",
+          "entry": 0.50049,
+          "sl": 0.45573187943316384,
+          "tp1": 0.5362964964534689,
+          "tp2": 0.5541997446802034,
+          "confidence": 69
+        }
+      ]
+    },
+    {
+      "date": "2026-08-21",
+      "session": "MALAM",
+      "saved_at": "2026-08-21T16:37:04+07:00",
+      "signals": [
+        {
+          "coin_id": "world-liberty-financial",
+          "symbol": "WLFI",
+          "name": "World Liberty Financial",
+          "action": "BUY",
+          "entry": 0.062117,
+          "sl": 0.06092551611142974,
+          "tp1": 0.0631317063432226,
+          "tp2": 0.06363905951483391,
+          "confidence": 69
+        },
+        {
+          "coin_id": "worldcoin-wld",
+          "symbol": "WLD",
+          "name": "Worldcoin",
+          "action": "BUY",
+          "entry": 0.388186,
+          "sl": 0.3795825256946642,
+          "tp1": 0.39528797091947476,
+          "tp2": 0.39883895637921213,
+          "confidence": 69
+        }
+      ]
+    },
+    {
+      "date": "2026-08-22",
+      "session": "PAGI",
+      "saved_at": "2026-08-22T10:42:24+07:00",
+      "signals": [
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "BUY",
+          "entry": 0.154963,
+          "sl": 0.14764276609762528,
+          "tp1": 0.16081918712189977,
+          "tp2": 0.16374728068284963,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.159975,
+          "result_at": "2026-08-24T23:39:34+07:00"
+        },
+        {
+          "coin_id": "bittensor",
+          "symbol": "TAO",
+          "name": "Bittensor",
+          "action": "BUY",
+          "entry": 247.75,
+          "sl": 240.51466840471522,
+          "tp1": 253.53826527622783,
+          "tp2": 256.4323979143417,
+          "confidence": 82,
+          "result": "HIT SL",
+          "result_price": 243.29,
+          "result_at": "2026-08-24T23:39:34+07:00"
+        },
+        {
+          "coin_id": "ondo-finance",
+          "symbol": "ONDO",
+          "name": "Ondo",
+          "action": "BUY",
+          "entry": 0.420745,
+          "sl": 0.4092590737464271,
+          "tp1": 0.43223092625357284,
+          "tp2": 0.43797388938035925,
+          "confidence": 82,
+          "result": "HIT SL",
+          "result_price": 0.380887,
+          "result_at": "2026-08-24T23:39:34+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-23",
+      "session": "PAGI",
+      "saved_at": "2026-08-23T10:51:03+07:00",
+      "signals": [
+        {
+          "coin_id": "jito-governance-token",
+          "symbol": "JTO",
+          "name": "Jito",
+          "action": "SELL",
+          "entry": 0.570292,
+          "sl": 0.5868675723276681,
+          "tp1": 0.553716427672332,
+          "tp2": 0.5454286415084979,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.58359,
+          "result_at": "2026-08-24T23:39:34+07:00"
+        },
+        {
+          "coin_id": "chiliz",
+          "symbol": "CHZ",
+          "name": "Chiliz",
+          "action": "SELL",
+          "entry": 0.01370915,
+          "sl": 0.014056313426445708,
+          "tp1": 0.013361986573554292,
+          "tp2": 0.013188404860331437,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 0.01464297,
+          "result_at": "2026-08-24T23:39:34+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-23",
+      "session": "MALAM",
+      "saved_at": "2026-08-23T16:28:15+07:00",
+      "signals": [
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "BUY",
+          "entry": 0.167869,
+          "sl": 0.1603615447308051,
+          "tp1": 0.17387496421535592,
+          "tp2": 0.17687794632303386,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 0.159975,
+          "result_at": "2026-08-24T23:39:34+07:00"
+        },
+        {
+          "coin_id": "pump-fun",
+          "symbol": "PUMP",
+          "name": "Pump.fun",
+          "action": "BUY",
+          "entry": 0.00517201,
+          "sl": 0.004920208033752719,
+          "tp1": 0.005373451572997826,
+          "tp2": 0.005474172359496738,
+          "confidence": 69,
+          "result": "HIT TP1",
+          "result_price": 0.00492185,
+          "result_at": "2026-08-24T23:39:34+07:00"
+        },
+        {
+          "coin_id": "pyth-network",
+          "symbol": "PYTH",
+          "name": "Pyth Network",
+          "action": "BUY",
+          "entry": 0.050998,
+          "sl": 0.04935055058382804,
+          "tp1": 0.05264544941617196,
+          "tp2": 0.05346917412425794,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.050751,
+          "result_at": "2026-08-24T23:39:34+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-24",
+      "session": "PAGI",
+      "saved_at": "2026-08-24T10:55:08+07:00",
+      "signals": [
+        {
+          "coin_id": "uniswap",
+          "symbol": "UNI",
+          "name": "Uniswap",
+          "action": "BUY",
+          "entry": 4.43,
+          "sl": 4.3119492549872405,
+          "tp1": 4.548050745012759,
+          "tp2": 4.607076117519139,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 4.36,
+          "result_at": "2026-08-24T23:39:34+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-24",
+      "session": "MALAM",
+      "saved_at": "2026-08-24T23:53:29+07:00",
+      "signals": [
+        {
+          "coin_id": "zama",
+          "symbol": "ZAMA",
+          "name": "Zama",
+          "action": "BUY",
+          "entry": 0.061314,
+          "sl": 0.05947312747313349,
+          "tp1": 0.06315487252686651,
+          "tp2": 0.06407530879029977,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.059486,
+          "result_at": "2026-08-25T10:49:28+07:00"
+        },
+        {
+          "coin_id": "jasmycoin",
+          "symbol": "JASMY",
+          "name": "JasmyCoin",
+          "action": "BUY",
+          "entry": 0.0046299,
+          "sl": 0.004494165805661341,
+          "tp1": 0.004738487355470927,
+          "tp2": 0.004792781033206391,
+          "confidence": 69,
+          "result": "HIT TP1",
+          "result_price": 0.00470314,
+          "result_at": "2026-08-25T10:49:28+07:00"
+        },
+        {
+          "coin_id": "grass",
+          "symbol": "GRASS",
+          "name": "Grass",
+          "action": "BUY",
+          "entry": 0.37273,
+          "sl": 0.35630645740559774,
+          "tp1": 0.3858688340755218,
+          "tp2": 0.39243825111328273,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.360829,
+          "result_at": "2026-08-25T10:49:28+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-25",
+      "session": "PAGI",
+      "saved_at": "2026-08-25T10:49:29+07:00",
+      "signals": [
+        {
+          "coin_id": "the-black-bull",
+          "symbol": "ANSEM",
+          "name": "The Black Bull",
+          "action": "BUY",
+          "entry": 0.271574,
+          "sl": 0.2592147717200452,
+          "tp1": 0.28393322827995476,
+          "tp2": 0.2901128424199321,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 0.255543,
+          "result_at": "2026-08-25T16:36:23+07:00"
+        },
+        {
+          "coin_id": "injective-protocol",
+          "symbol": "INJ",
+          "name": "Injective",
+          "action": "BUY",
+          "entry": 5.91,
+          "sl": 5.706894513150058,
+          "tp1": 6.072484389479954,
+          "tp2": 6.153726584219932,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 5.91,
+          "result_at": "2026-08-25T16:36:23+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-25",
+      "session": "MALAM",
+      "saved_at": "2026-08-25T16:36:23+07:00",
+      "signals": [
+        {
+          "coin_id": "fetch-ai",
+          "symbol": "FET",
+          "name": "Artificial Superintelligence Alliance",
+          "action": "BUY",
+          "entry": 0.172771,
+          "sl": 0.16950170525314948,
+          "tp1": 0.17604029474685054,
+          "tp2": 0.1776749421202758,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.16547,
+          "result_at": "2026-08-26T10:54:21+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-26",
+      "session": "PAGI",
+      "saved_at": "2026-08-26T10:54:22+07:00",
+      "signals": [
+        {
+          "coin_id": "layerzero",
+          "symbol": "ZRO",
+          "name": "LayerZero",
+          "action": "BUY",
+          "entry": 1.2,
+          "sl": 1.1525914147986571,
+          "tp1": 1.2474085852013428,
+          "tp2": 1.2711128778020142,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 1.18,
+          "result_at": "2026-08-26T16:42:12+07:00"
+        },
+        {
+          "coin_id": "blockstack",
+          "symbol": "STX",
+          "name": "Stacks",
+          "action": "BUY",
+          "entry": 0.278174,
+          "sl": 0.2667187568424848,
+          "tp1": 0.2873381945260121,
+          "tp2": 0.2919202917890182,
+          "confidence": 76,
+          "result": "HIT TP1",
+          "result_price": 0.269353,
+          "result_at": "2026-08-26T16:42:12+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-26",
+      "session": "MALAM",
+      "saved_at": "2026-08-26T16:42:13+07:00",
+      "signals": [
+        {
+          "coin_id": "bitway",
+          "symbol": "BTW",
+          "name": "Bitway",
+          "action": "SELL",
+          "entry": 0.393665,
+          "sl": 0.4137798025693838,
+          "tp1": 0.3735501974306162,
+          "tp2": 0.3634927961459243,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.398634,
+          "result_at": "2026-08-27T20:52:27+07:00"
+        },
+        {
+          "coin_id": "jasmycoin",
+          "symbol": "JASMY",
+          "name": "JasmyCoin",
+          "action": "SELL",
+          "entry": 0.00468181,
+          "sl": 0.004828406953990258,
+          "tp1": 0.004535213046009742,
+          "tp2": 0.004461914569014613,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.00483015,
+          "result_at": "2026-08-27T20:52:27+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-28",
+      "session": "MALAM",
+      "saved_at": "2026-08-28T21:58:37+07:00",
+      "signals": [
+        {
+          "coin_id": "official-trump",
+          "symbol": "TRUMP",
+          "name": "Official Trump",
+          "action": "BUY",
+          "entry": 2.83,
+          "sl": 2.727572245040702,
+          "tp1": 2.9119422039674387,
+          "tp2": 2.952913305951158,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 2.75,
+          "result_at": "2026-08-29T16:47:46+07:00"
+        },
+        {
+          "coin_id": "jito-governance-token",
+          "symbol": "JTO",
+          "name": "Jito",
+          "action": "SELL",
+          "entry": 0.493302,
+          "sl": 0.5022650126113459,
+          "tp1": 0.48433898738865405,
+          "tp2": 0.4798574810829811,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.485117,
+          "result_at": "2026-08-29T16:47:46+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-29",
+      "session": "MALAM",
+      "saved_at": "2026-08-29T16:47:47+07:00",
+      "signals": [
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "SELL",
+          "entry": 0.156439,
+          "sl": 0.16121940026223816,
+          "tp1": 0.15165859973776183,
+          "tp2": 0.14926839960664273,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.159218,
+          "result_at": "2026-08-30T15:58:50+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-30",
+      "session": "MALAM",
+      "saved_at": "2026-08-30T21:23:22+07:00",
+      "signals": [
+        {
+          "coin_id": "pyth-network",
+          "symbol": "PYTH",
+          "name": "Pyth Network",
+          "action": "BUY",
+          "entry": 0.04951692,
+          "sl": 0.04877709278156166,
+          "tp1": 0.05025674721843834,
+          "tp2": 0.050626660827657516,
+          "confidence": 69,
+          "result": "HIT TP1",
+          "result_price": 0.04740459,
+          "result_at": "2026-08-31T16:25:43+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "session": "MALAM",
+      "saved_at": "2026-08-31T16:25:44+07:00",
+      "signals": [
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "SELL",
+          "entry": 0.150857,
+          "sl": 0.15454736250072157,
+          "tp1": 0.1471666374992784,
+          "tp2": 0.14532145624891762,
+          "confidence": 63,
+          "result": "HIT TP1",
+          "result_price": 0.150675,
+          "result_at": "2026-09-01T15:22:41+07:00"
+        },
+        {
+          "coin_id": "official-trump",
+          "symbol": "TRUMP",
+          "name": "Official Trump",
+          "action": "SELL",
+          "entry": 2.4,
+          "sl": 2.4602900220954793,
+          "tp1": 2.3397099779045205,
+          "tp2": 2.3095649668567804,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 2.35,
+          "result_at": "2026-09-01T15:22:41+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-01",
+      "session": "MALAM",
+      "saved_at": "2026-09-01T20:58:35+07:00",
+      "signals": [
+        {
+          "coin_id": "dogwifcoin",
+          "symbol": "WIF",
+          "name": "dogwifhat",
+          "action": "BUY",
+          "entry": 0.201214,
+          "sl": 0.19791881686926527,
+          "tp1": 0.20450918313073474,
+          "tp2": 0.2061567746961021,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 0.196746,
+          "result_at": "2026-09-02T14:42:06+07:00"
+        },
+        {
+          "coin_id": "bonk",
+          "symbol": "BONK",
+          "name": "Bonk",
+          "action": "BUY",
+          "entry": 3.15e-06,
+          "sl": 3.072513919029889e-06,
+          "tp1": 3.227486080970111e-06,
+          "tp2": 3.266229121455166e-06,
+          "confidence": 69,
+          "result": "HIT TP1",
+          "result_price": 2.99e-06,
+          "result_at": "2026-09-02T14:42:06+07:00"
+        },
+        {
+          "coin_id": "cash-cat",
+          "symbol": "CASHCAT",
+          "name": "Cash Cat",
+          "action": "BUY",
+          "entry": 0.213829,
+          "sl": 0.20192522838071988,
+          "tp1": 0.2257327716192801,
+          "tp2": 0.23168465742892014,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.289216,
+          "result_at": "2026-09-02T14:42:06+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-02",
+      "session": "MALAM",
+      "saved_at": "2026-09-02T14:42:07+07:00",
+      "signals": [
+        {
+          "coin_id": "useless-3",
+          "symbol": "USELESS",
+          "name": "Useless Coin",
+          "action": "BUY",
+          "entry": 0.117777,
+          "sl": 0.11119773557696645,
+          "tp1": 0.12304041153842685,
+          "tp2": 0.12567211730764027,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.1475,
+          "result_at": "2026-09-03T14:51:15+07:00"
+        },
+        {
+          "coin_id": "ether-fi",
+          "symbol": "ETHFI",
+          "name": "Ether.fi",
+          "action": "BUY",
+          "entry": 0.606362,
+          "sl": 0.590049789084162,
+          "tp1": 0.622674210915838,
+          "tp2": 0.630830316373757,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.568775,
+          "result_at": "2026-09-03T14:51:15+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-03",
+      "session": "MALAM",
+      "saved_at": "2026-09-03T14:51:16+07:00",
+      "signals": [
+        {
+          "coin_id": "plasma",
+          "symbol": "XPL",
+          "name": "Plasma",
+          "action": "BUY",
+          "entry": 0.08727,
+          "sl": 0.08577972606868005,
+          "tp1": 0.08876027393131995,
+          "tp2": 0.08950541089697993,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.093343,
+          "result_at": "2026-09-04T14:46:56+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-04",
+      "session": "MALAM",
+      "saved_at": "2026-09-04T20:12:43+07:00",
+      "signals": [
+        {
+          "coin_id": "injective-protocol",
+          "symbol": "INJ",
+          "name": "Injective",
+          "action": "SELL",
+          "entry": 4.73,
+          "sl": 4.797476879952462,
+          "tp1": 4.662523120047539,
+          "tp2": 4.628784680071308,
+          "confidence": 69,
+          "result": "HIT TP1",
+          "result_price": 4.89,
+          "result_at": "2026-09-05T14:28:30+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-05",
+      "session": "MALAM",
+      "saved_at": "2026-09-05T19:27:19+07:00",
+      "signals": [
+        {
+          "coin_id": "seeker",
+          "symbol": "SKR",
+          "name": "Seeker",
+          "action": "BUY",
+          "entry": 0.02282207,
+          "sl": 0.02165348970171743,
+          "tp1": 0.02399065029828257,
+          "tp2": 0.02457494044742386,
+          "confidence": 63,
+          "result": "HIT TP1",
+          "result_price": 0.02210529,
+          "result_at": "2026-09-06T14:42:08+07:00"
+        },
+        {
+          "coin_id": "pons",
+          "symbol": "PONS",
+          "name": "Pons",
+          "action": "BUY",
+          "entry": 0.894883,
+          "sl": 0.8186998482201362,
+          "tp1": 0.955829521423891,
+          "tp2": 0.9863027821358366,
+          "confidence": 69,
+          "result": "HIT TP1",
+          "result_price": 0.90137,
+          "result_at": "2026-09-06T14:42:08+07:00"
+        },
+        {
+          "coin_id": "aster-2",
+          "symbol": "ASTER",
+          "name": "Aster",
+          "action": "BUY",
+          "entry": 0.810779,
+          "sl": 0.7881219427413516,
+          "tp1": 0.8289046458069187,
+          "tp2": 0.8379674687103781,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.769768,
+          "result_at": "2026-09-06T14:42:08+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-06",
+      "session": "MALAM",
+      "saved_at": "2026-09-06T19:42:58+07:00",
+      "signals": [
+        {
+          "coin_id": "aave",
+          "symbol": "AAVE",
+          "name": "Aave",
+          "action": "BUY",
+          "entry": 135.74,
+          "sl": 133.65182090435056,
+          "tp1": 137.82817909564946,
+          "tp2": 138.8722686434742,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 132.6,
+          "result_at": "2026-09-07T15:00:23+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-07",
+      "session": "MALAM",
+      "saved_at": "2026-09-07T21:51:33+07:00",
+      "signals": [
+        {
+          "coin_id": "theta-token",
+          "symbol": "THETA",
+          "name": "Theta Network",
+          "action": "BUY",
+          "entry": 0.189048,
+          "sl": 0.1863175000184178,
+          "tp1": 0.1917784999815822,
+          "tp2": 0.1931437499723733,
+          "confidence": 76,
+          "result": "HIT TP1",
+          "result_price": 0.183755,
+          "result_at": "2026-09-08T14:53:04+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "session": "MALAM",
+      "saved_at": "2026-09-08T20:22:07+07:00",
+      "signals": [
+        {
+          "coin_id": "four",
+          "symbol": "FORM",
+          "name": "Four",
+          "action": "BUY",
+          "entry": 0.317724,
+          "sl": 0.2902276006828388,
+          "tp1": 0.33972111945372896,
+          "tp2": 0.35071967918059344,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.295008,
+          "result_at": "2026-09-09T14:56:00+07:00"
+        },
+        {
+          "coin_id": "plasma",
+          "symbol": "XPL",
+          "name": "Plasma",
+          "action": "BUY",
+          "entry": 0.094599,
+          "sl": 0.09257784762104349,
+          "tp1": 0.09662015237895652,
+          "tp2": 0.09763072856843479,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.097502,
+          "result_at": "2026-09-09T14:56:00+07:00"
+        },
+        {
+          "coin_id": "aerodrome-finance",
+          "symbol": "AERO",
+          "name": "Aerodrome Finance",
+          "action": "BUY",
+          "entry": 0.635981,
+          "sl": 0.6137278804702602,
+          "tp1": 0.6582341195297399,
+          "tp2": 0.6693606792946099,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 0.616342,
+          "result_at": "2026-09-09T14:56:00+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-09",
+      "session": "MALAM",
+      "saved_at": "2026-09-09T20:29:52+07:00",
+      "signals": [
+        {
+          "coin_id": "aptos",
+          "symbol": "APT",
+          "name": "Aptos",
+          "action": "BUY",
+          "entry": 0.675355,
+          "sl": 0.6584535242713796,
+          "tp1": 0.6888761805828963,
+          "tp2": 0.6956367708743446,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 0.62385,
+          "result_at": "2026-09-10T14:55:38+07:00"
+        },
+        {
+          "coin_id": "raydium",
+          "symbol": "RAY",
+          "name": "Raydium",
+          "action": "BUY",
+          "entry": 1.34,
+          "sl": 1.280285446847876,
+          "tp1": 1.3997145531521242,
+          "tp2": 1.4295718297281863,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 1.37,
+          "result_at": "2026-09-10T14:55:38+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-10",
+      "session": "MALAM",
+      "saved_at": "2026-09-10T20:21:21+07:00",
+      "signals": [
+        {
+          "coin_id": "cash-cat",
+          "symbol": "CASHCAT",
+          "name": "Cash Cat",
+          "action": "SELL",
+          "entry": 0.155489,
+          "sl": 0.16325724340779174,
+          "tp1": 0.14772075659220824,
+          "tp2": 0.14383663488831233,
+          "confidence": 76,
+          "result": "HIT TP1",
+          "result_price": 0.172612,
+          "result_at": "2026-09-11T14:51:42+07:00"
+        },
+        {
+          "coin_id": "artificial-inu-3",
+          "symbol": "AI",
+          "name": "Artificial Inu",
+          "action": "SELL",
+          "entry": 0.184161,
+          "sl": 0.20343228940421682,
+          "tp1": 0.16874396847662654,
+          "tp2": 0.1610354527149398,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.258288,
+          "result_at": "2026-09-11T14:51:42+07:00"
+        },
+        {
+          "coin_id": "chainlink",
+          "symbol": "LINK",
+          "name": "Chainlink",
+          "action": "SELL",
+          "entry": 11.64,
+          "sl": 11.77051585166861,
+          "tp1": 11.50948414833139,
+          "tp2": 11.444226222497086,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 11.49,
+          "result_at": "2026-09-11T14:51:42+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-11",
+      "session": "MALAM",
+      "saved_at": "2026-09-11T20:20:14+07:00",
+      "signals": [
+        {
+          "coin_id": "raydium",
+          "symbol": "RAY",
+          "name": "Raydium",
+          "action": "BUY",
+          "entry": 1.63,
+          "sl": 1.54229579007185,
+          "tp1": 1.7177042099281499,
+          "tp2": 1.761556314892225,
+          "confidence": 69,
+          "result": "HIT TP1",
+          "result_price": 1.61,
+          "result_at": "2026-09-12T14:44:00+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-12",
+      "session": "MALAM",
+      "saved_at": "2026-09-12T19:40:55+07:00",
+      "signals": [
+        {
+          "coin_id": "useless-3",
+          "symbol": "USELESS",
+          "name": "Useless Coin",
+          "action": "BUY",
+          "entry": 0.243685,
+          "sl": 0.23397167696103197,
+          "tp1": 0.2533983230389681,
+          "tp2": 0.2582549845584521,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.223589,
+          "result_at": "2026-09-13T15:04:00+07:00"
+        },
+        {
+          "coin_id": "jupiter-exchange-solana",
+          "symbol": "JUP",
+          "name": "Jupiter",
+          "action": "BUY",
+          "entry": 0.247929,
+          "sl": 0.2441525576869732,
+          "tp1": 0.25170544231302683,
+          "tp2": 0.2535936634695402,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 0.236095,
+          "result_at": "2026-09-13T15:04:00+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-13",
+      "session": "MALAM",
+      "saved_at": "2026-09-13T20:41:52+07:00",
+      "signals": [
+        {
+          "coin_id": "virtual-protocol",
+          "symbol": "VIRTUAL",
+          "name": "Virtuals Protocol",
+          "action": "SELL",
+          "entry": 0.613862,
+          "sl": 0.6201698198498955,
+          "tp1": 0.6075541801501045,
+          "tp2": 0.6044002702251567,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.623197,
+          "result_at": "2026-09-14T15:38:02+07:00"
+        },
+        {
+          "coin_id": "golem",
+          "symbol": "GLM",
+          "name": "Golem",
+          "action": "BUY",
+          "entry": 0.132409,
+          "sl": 0.12801878245033432,
+          "tp1": 0.13592117403973253,
+          "tp2": 0.13767726105959882,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.121319,
+          "result_at": "2026-09-14T15:38:02+07:00"
+        },
+        {
+          "coin_id": "lobster-2",
+          "symbol": "龙虾",
+          "name": "龙虾 (Lobster)",
+          "action": "BUY",
+          "entry": 0.149425,
+          "sl": 0.13599336852547714,
+          "tp1": 0.16285663147452287,
+          "tp2": 0.16957244721178433,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 0.136491,
+          "result_at": "2026-09-14T15:38:02+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-14",
+      "session": "MALAM",
+      "saved_at": "2026-09-14T22:43:26+07:00",
+      "signals": [
+        {
+          "coin_id": "thorchain",
+          "symbol": "RUNE",
+          "name": "THORChain",
+          "action": "BUY",
+          "entry": 0.520991,
+          "sl": 0.513976084772612,
+          "tp1": 0.5266029321819103,
+          "tp2": 0.5294088982728655,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.506816,
+          "result_at": "2026-09-15T15:26:57+07:00"
+        },
+        {
+          "coin_id": "near",
+          "symbol": "NEAR",
+          "name": "NEAR Protocol",
+          "action": "BUY",
+          "entry": 2.4,
+          "sl": 2.369435187845773,
+          "tp1": 2.430564812154227,
+          "tp2": 2.4458472182313407,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 2.36,
+          "result_at": "2026-09-15T15:26:57+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-15",
+      "session": "MALAM",
+      "saved_at": "2026-09-15T21:12:23+07:00",
+      "signals": [
+        {
+          "coin_id": "falcon-finance-ff",
+          "symbol": "FF",
+          "name": "Falcon Finance",
+          "action": "BUY",
+          "entry": 0.150531,
+          "sl": 0.1423375364179477,
+          "tp1": 0.1587244635820523,
+          "tp2": 0.16282119537307846,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.138456,
+          "result_at": "2026-09-16T15:20:44+07:00"
+        },
+        {
+          "coin_id": "lobster-2",
+          "symbol": "龙虾",
+          "name": "龙虾 (Lobster)",
+          "action": "BUY",
+          "entry": 0.179261,
+          "sl": 0.16960660922384999,
+          "tp1": 0.18698451262092,
+          "tp2": 0.19084626893138001,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.204067,
+          "result_at": "2026-09-16T15:20:44+07:00"
+        },
+        {
+          "coin_id": "eigenlayer",
+          "symbol": "EIGEN",
+          "name": "EigenCloud (prev. EigenLayer)",
+          "action": "SELL",
+          "entry": 0.199219,
+          "sl": 0.20169822496977016,
+          "tp1": 0.19673977503022985,
+          "tp2": 0.19550016254534477,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.18953,
+          "result_at": "2026-09-16T15:20:44+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-16",
+      "session": "MALAM",
+      "saved_at": "2026-09-16T21:04:20+07:00",
+      "signals": [
+        {
+          "coin_id": "fetch-ai",
+          "symbol": "FET",
+          "name": "Artificial Superintelligence Alliance",
+          "action": "SELL",
+          "entry": 0.150182,
+          "sl": 0.15213178854705883,
+          "tp1": 0.1482322114529412,
+          "tp2": 0.14725731717941176,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 0.157349,
+          "result_at": "2026-09-17T15:26:53+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-17",
+      "session": "MALAM",
+      "saved_at": "2026-09-17T21:09:25+07:00",
+      "signals": [
+        {
+          "coin_id": "raydium",
+          "symbol": "RAY",
+          "name": "Raydium",
+          "action": "BUY",
+          "entry": 1.48,
+          "sl": 1.4349383285860406,
+          "tp1": 1.5250616714139593,
+          "tp2": 1.547592507120939,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 1.73,
+          "result_at": "2026-09-18T15:01:16+07:00"
+        },
+        {
+          "coin_id": "uniswap",
+          "symbol": "UNI",
+          "name": "Uniswap",
+          "action": "BUY",
+          "entry": 7.23,
+          "sl": 7.040473722242444,
+          "tp1": 7.419526277757557,
+          "tp2": 7.514289416636335,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 8.74,
+          "result_at": "2026-09-18T15:01:16+07:00"
+        },
+        {
+          "coin_id": "derive",
+          "symbol": "DRV",
+          "name": "Derive",
+          "action": "BUY",
+          "entry": 0.23406,
+          "sl": 0.21796957068839234,
+          "tp1": 0.25015042931160764,
+          "tp2": 0.25819564396741146,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.235028,
+          "result_at": "2026-09-18T15:01:16+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-18",
+      "session": "MALAM",
+      "saved_at": "2026-09-18T20:28:16+07:00",
+      "signals": [
+        {
+          "coin_id": "pancakeswap-token",
+          "symbol": "CAKE",
+          "name": "PancakeSwap",
+          "action": "BUY",
+          "entry": 2.48,
+          "sl": 2.443782267538024,
+          "tp1": 2.516217732461976,
+          "tp2": 2.5343265986929646,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 2.4,
+          "result_at": "2026-09-19T14:51:59+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-19",
+      "session": "MALAM",
+      "saved_at": "2026-09-19T19:56:24+07:00",
+      "signals": [
+        {
+          "coin_id": "meta-2-2",
+          "symbol": "META",
+          "name": "MetaDAO",
+          "action": "BUY",
+          "entry": 5.87,
+          "sl": 5.547131403732987,
+          "tp1": 6.192868596267013,
+          "tp2": 6.35430289440052,
+          "confidence": 63,
+          "result": "HIT TP1",
+          "result_price": 5.35,
+          "result_at": "2026-09-20T15:21:20+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-20",
+      "session": "MALAM",
+      "saved_at": "2026-09-20T20:28:58+07:00",
+      "signals": [
+        {
+          "coin_id": "near",
+          "symbol": "NEAR",
+          "name": "NEAR Protocol",
+          "action": "BUY",
+          "entry": 3.7,
+          "sl": 3.6230636244437644,
+          "tp1": 3.776936375556236,
+          "tp2": 3.815404563334354,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 4.33,
+          "result_at": "2026-09-21T15:39:29+07:00"
+        },
+        {
+          "coin_id": "zama",
+          "symbol": "ZAMA",
+          "name": "Zama",
+          "action": "BUY",
+          "entry": 0.094432,
+          "sl": 0.08672725034288832,
+          "tp1": 0.10059579972568934,
+          "tp2": 0.10367769958853401,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.097926,
+          "result_at": "2026-09-21T15:39:29+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-21",
+      "session": "MALAM",
+      "saved_at": "2026-09-21T22:42:53+07:00",
+      "signals": [
+        {
+          "coin_id": "pudgy-penguins",
+          "symbol": "PENGU",
+          "name": "Pudgy Penguins",
+          "action": "BUY",
+          "entry": 0.00863956,
+          "sl": 0.00845649485714944,
+          "tp1": 0.008822625142850558,
+          "tp2": 0.008914157714275839,
+          "confidence": 89,
+          "result": "HIT TP2",
+          "result_price": 0.00912574,
+          "result_at": "2026-09-22T15:18:51+07:00"
+        },
+        {
+          "coin_id": "dash",
+          "symbol": "DASH",
+          "name": "Dash",
+          "action": "BUY",
+          "entry": 60.12,
+          "sl": 59.011830897460676,
+          "tp1": 61.22816910253932,
+          "tp2": 61.78225365380897,
+          "confidence": 69,
+          "result": "HIT TP1",
+          "result_price": 60.07,
+          "result_at": "2026-09-22T15:18:51+07:00"
+        },
+        {
+          "coin_id": "pancakeswap-token",
+          "symbol": "CAKE",
+          "name": "PancakeSwap",
+          "action": "BUY",
+          "entry": 2.59,
+          "sl": 2.53826389218302,
+          "tp1": 2.6313888862535837,
+          "tp2": 2.6520833293803756,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 2.5,
+          "result_at": "2026-09-22T15:18:51+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-22",
+      "session": "MALAM",
+      "saved_at": "2026-09-22T20:56:09+07:00",
+      "signals": [
+        {
+          "coin_id": "virtual-protocol",
+          "symbol": "VIRTUAL",
+          "name": "Virtuals Protocol",
+          "action": "BUY",
+          "entry": 0.730979,
+          "sl": 0.7192997742842612,
+          "tp1": 0.7426582257157389,
+          "tp2": 0.7484978385736084,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.756116,
+          "result_at": "2026-09-23T15:20:41+07:00"
+        },
+        {
+          "coin_id": "filecoin",
+          "symbol": "FIL",
+          "name": "Filecoin",
+          "action": "BUY",
+          "entry": 1.018,
+          "sl": 0.9994972185408285,
+          "tp1": 1.0328022251673372,
+          "tp2": 1.0402033377510058,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 1.035,
+          "result_at": "2026-09-23T15:20:41+07:00"
+        },
+        {
+          "coin_id": "pudgy-penguins",
+          "symbol": "PENGU",
+          "name": "Pudgy Penguins",
+          "action": "BUY",
+          "entry": 0.00912214,
+          "sl": 0.0088853289945694,
+          "tp1": 0.009358951005430601,
+          "tp2": 0.009477356508145901,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.01086769,
+          "result_at": "2026-09-23T15:20:41+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-23",
+      "session": "MALAM",
+      "saved_at": "2026-09-23T21:06:37+07:00",
+      "signals": [
+        {
+          "coin_id": "dash",
+          "symbol": "DASH",
+          "name": "Dash",
+          "action": "BUY",
+          "entry": 64.62,
+          "sl": 63.331100135466,
+          "tp1": 65.908899864534,
+          "tp2": 66.55334979680102,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 61.06,
+          "result_at": "2026-09-24T15:12:25+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-24",
+      "session": "MALAM",
+      "saved_at": "2026-09-24T21:04:41+07:00",
+      "signals": [
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "BUY",
+          "entry": 0.219603,
+          "sl": 0.21361201080470588,
+          "tp1": 0.2255939891952941,
+          "tp2": 0.22858948379294117,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.224193,
+          "result_at": "2026-09-25T15:35:37+07:00"
+        },
+        {
+          "coin_id": "bitway",
+          "symbol": "BTW",
+          "name": "Bitway",
+          "action": "BUY",
+          "entry": 1.046,
+          "sl": 1.0129723792509222,
+          "tp1": 1.0790276207490779,
+          "tp2": 1.095541431123617,
+          "confidence": 63,
+          "result": "HIT TP1",
+          "result_price": 1.052,
+          "result_at": "2026-09-25T15:35:37+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-25",
+      "session": "MALAM",
+      "saved_at": "2026-09-25T15:35:38+07:00",
+      "signals": [
+        {
+          "coin_id": "optimism",
+          "symbol": "OP",
+          "name": "Optimism",
+          "action": "BUY",
+          "entry": 0.135575,
+          "sl": 0.1327433532306354,
+          "tp1": 0.137929851428207,
+          "tp2": 0.1391072771423105,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.143882,
+          "result_at": "2026-09-26T15:22:26+07:00"
+        },
+        {
+          "coin_id": "lido-dao",
+          "symbol": "LDO",
+          "name": "Lido DAO",
+          "action": "BUY",
+          "entry": 0.47196,
+          "sl": 0.4584038453203185,
+          "tp1": 0.4828049237437452,
+          "tp2": 0.4882273856156178,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.493317,
+          "result_at": "2026-09-26T15:22:26+07:00"
+        },
+        {
+          "coin_id": "sui",
+          "symbol": "SUI",
+          "name": "Sui",
+          "action": "BUY",
+          "entry": 1.032,
+          "sl": 1.0101256247524806,
+          "tp1": 1.0538743752475195,
+          "tp2": 1.0648115628712793,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 1.15,
+          "result_at": "2026-09-26T15:22:26+07:00"
+        },
+        {
+          "coin_id": "thorchain",
+          "symbol": "RUNE",
+          "name": "THORChain",
+          "action": "BUY",
+          "entry": 0.638823,
+          "sl": 0.6313721099948153,
+          "tp1": 0.6462738900051848,
+          "tp2": 0.6499993350077772,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.686854,
+          "result_at": "2026-09-26T15:22:26+07:00"
+        },
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "BUY",
+          "entry": 0.224193,
+          "sl": 0.21653185334741093,
+          "tp1": 0.23032191732207125,
+          "tp2": 0.23338637598310688,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.276557,
+          "result_at": "2026-09-26T15:22:26+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-26",
+      "session": "MALAM",
+      "saved_at": "2026-09-26T20:39:00+07:00",
+      "signals": [
+        {
+          "coin_id": "bedrock-token",
+          "symbol": "BR",
+          "name": "Bedrock",
+          "action": "BUY",
+          "entry": 1.041,
+          "sl": 0.9706930648901093,
+          "tp1": 1.1113069351098905,
+          "tp2": 1.146460402664836,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.91332,
+          "result_at": "2026-09-27T15:59:58+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-27",
+      "session": "MALAM",
+      "saved_at": "2026-09-27T21:39:51+07:00",
+      "signals": [
+        {
+          "coin_id": "marscoin-4",
+          "symbol": "MARSCOIN",
+          "name": "MarsCoin",
+          "action": "BUY",
+          "entry": 0.126916,
+          "sl": 0.12118340613285628,
+          "tp1": 0.13264859386714373,
+          "tp2": 0.13551489080071558,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.14441,
+          "result_at": "2026-09-28T16:27:16+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-28",
+      "session": "MALAM",
+      "saved_at": "2026-09-28T16:27:17+07:00",
+      "signals": [
+        {
+          "coin_id": "cash-cat",
+          "symbol": "CASHCAT",
+          "name": "Cash Cat",
+          "action": "BUY",
+          "entry": 0.19308,
+          "sl": 0.18334460911538786,
+          "tp1": 0.20281539088461215,
+          "tp2": 0.2076830863269182,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 0.175177,
+          "result_at": "2026-09-29T16:32:27+07:00"
+        },
+        {
+          "coin_id": "hash-2",
+          "symbol": "HASH",
+          "name": "Provenance Blockchain",
+          "action": "SELL",
+          "entry": 0.00598876,
+          "sl": 0.006462509236501921,
+          "tp1": 0.005609760610798463,
+          "tp2": 0.0054202609161976955,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 0.00696755,
+          "result_at": "2026-09-29T16:32:27+07:00"
+        },
+        {
+          "coin_id": "the-graph",
+          "symbol": "GRT",
+          "name": "The Graph",
+          "action": "BUY",
+          "entry": 0.03229569,
+          "sl": 0.03074509335648267,
+          "tp1": 0.03384628664351733,
+          "tp2": 0.034621584965275995,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 0.03051385,
+          "result_at": "2026-09-29T16:32:27+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "session": "MALAM",
+      "saved_at": "2026-09-29T16:32:27+07:00",
+      "signals": [
+        {
+          "coin_id": "xdce-crowd-sale",
+          "symbol": "XDC",
+          "name": "XDC Network",
+          "action": "BUY",
+          "entry": 0.03559175,
+          "sl": 0.03422781871528434,
+          "tp1": 0.03668289502777253,
+          "tp2": 0.03722846754165879,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.03475242,
+          "result_at": "2026-09-30T16:24:02+07:00"
+        },
+        {
+          "coin_id": "virtual-protocol",
+          "symbol": "VIRTUAL",
+          "name": "Virtuals Protocol",
+          "action": "BUY",
+          "entry": 0.815545,
+          "sl": 0.7936267776688268,
+          "tp1": 0.8374632223311731,
+          "tp2": 0.8484223334967596,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 0.785344,
+          "result_at": "2026-09-30T16:24:02+07:00"
+        },
+        {
+          "coin_id": "marscoin-4",
+          "symbol": "MARSCOIN",
+          "name": "MarsCoin",
+          "action": "BUY",
+          "entry": 0.157183,
+          "sl": 0.1500757470831177,
+          "tp1": 0.1642902529168823,
+          "tp2": 0.16784387937532344,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 0.14179,
+          "result_at": "2026-09-30T16:24:02+07:00"
+        },
+        {
+          "coin_id": "pump-fun",
+          "symbol": "PUMP",
+          "name": "Pump.fun",
+          "action": "BUY",
+          "entry": 0.00507433,
+          "sl": 0.004883627643479576,
+          "tp1": 0.0052650323565204245,
+          "tp2": 0.005360383534780637,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.0057912,
+          "result_at": "2026-09-30T16:24:02+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "session": "MALAM",
+      "saved_at": "2026-09-30T16:24:02+07:00",
+      "signals": [
+        {
+          "coin_id": "lido-dao",
+          "symbol": "LDO",
+          "name": "Lido DAO",
+          "action": "BUY",
+          "entry": 0.479113,
+          "sl": 0.4707504413840918,
+          "tp1": 0.48747555861590824,
+          "tp2": 0.49165683792386233,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.446937,
+          "result_at": "2026-10-01T16:51:04+07:00"
+        },
+        {
+          "coin_id": "curve-dao-token",
+          "symbol": "CRV",
+          "name": "Curve DAO",
+          "action": "BUY",
+          "entry": 0.404159,
+          "sl": 0.3914209599190285,
+          "tp1": 0.4143494320647772,
+          "tp2": 0.41944464809716586,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.384967,
+          "result_at": "2026-10-01T16:51:04+07:00"
+        },
+        {
+          "coin_id": "near",
+          "symbol": "NEAR",
+          "name": "NEAR Protocol",
+          "action": "BUY",
+          "entry": 5.09,
+          "sl": 4.949065552477995,
+          "tp1": 5.230934447522005,
+          "tp2": 5.301401671283007,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 5.22,
+          "result_at": "2026-10-01T16:51:04+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-01",
+      "session": "MALAM",
+      "saved_at": "2026-10-01T16:51:04+07:00",
+      "signals": [
+        {
+          "coin_id": "useless-3",
+          "symbol": "USELESS",
+          "name": "Useless Coin",
+          "action": "SELL",
+          "entry": 0.22975,
+          "sl": 0.23783842020795112,
+          "tp1": 0.2216615797920489,
+          "tp2": 0.21761736968807333,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 0.250906,
+          "result_at": "2026-10-02T16:26:56+07:00"
+        },
+        {
+          "coin_id": "layerzero",
+          "symbol": "ZRO",
+          "name": "LayerZero",
+          "action": "SELL",
+          "entry": 1.65,
+          "sl": 1.6990724598650573,
+          "tp1": 1.6009275401349425,
+          "tp2": 1.5763913102024136,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 1.85,
+          "result_at": "2026-10-02T16:26:56+07:00"
+        },
+        {
+          "coin_id": "quant-network",
+          "symbol": "QNT",
+          "name": "Quant",
+          "action": "BUY",
+          "entry": 293.21,
+          "sl": 283.10883157969226,
+          "tp1": 303.3111684203077,
+          "tp2": 308.3617526304616,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 232.49,
+          "result_at": "2026-10-02T16:26:56+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-03",
+      "session": "MALAM",
+      "saved_at": "2026-10-03T21:10:10+07:00",
+      "signals": [
+        {
+          "coin_id": "the-sandbox",
+          "symbol": "SAND",
+          "name": "The Sandbox",
+          "action": "BUY",
+          "entry": 0.073966,
+          "sl": 0.06966640186517327,
+          "tp1": 0.07826559813482674,
+          "tp2": 0.0804153972022401,
+          "confidence": 63,
+          "result": "HIT TP1",
+          "result_price": 0.073934,
+          "result_at": "2026-10-04T16:25:45+07:00"
+        },
+        {
+          "coin_id": "fartcoin",
+          "symbol": "FARTCOIN",
+          "name": "Fartcoin",
+          "action": "SELL",
+          "entry": 0.174066,
+          "sl": 0.17685354555082913,
+          "tp1": 0.17127845444917086,
+          "tp2": 0.16988468167375628,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 0.17864,
+          "result_at": "2026-10-04T16:25:45+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-04",
+      "session": "MALAM",
+      "saved_at": "2026-10-04T16:25:45+07:00",
+      "signals": [
+        {
+          "coin_id": "stonk-3",
+          "symbol": "STONK",
+          "name": "STONK",
+          "action": "SELL",
+          "entry": 0.191359,
+          "sl": 0.19925408572045777,
+          "tp1": 0.18346391427954223,
+          "tp2": 0.17951637141931334,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 0.207975,
+          "result_at": "2026-10-05T17:06:10+07:00"
+        },
+        {
+          "coin_id": "monad",
+          "symbol": "MON",
+          "name": "Monad",
+          "action": "BUY",
+          "entry": 0.03431392,
+          "sl": 0.03348463696414695,
+          "tp1": 0.03502150589460986,
+          "tp2": 0.035375298841914794,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 0.03232736,
+          "result_at": "2026-10-05T17:06:10+07:00"
+        },
+        {
+          "coin_id": "arweave",
+          "symbol": "AR",
+          "name": "Arweave",
+          "action": "SELL",
+          "entry": 4.45,
+          "sl": 4.510432100417002,
+          "tp1": 4.389567899582999,
+          "tp2": 4.359351849374498,
+          "confidence": 69,
+          "result": "HIT TP1",
+          "result_price": 4.47,
+          "result_at": "2026-10-05T17:06:10+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "session": "MALAM",
+      "saved_at": "2026-10-06T16:50:43+07:00",
+      "signals": [
+        {
+          "coin_id": "raydium",
+          "symbol": "RAY",
+          "name": "Raydium",
+          "action": "BUY",
+          "entry": 2.15,
+          "sl": 2.1157036033273,
+          "tp1": 2.1842963966727,
+          "tp2": 2.20144459500905,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 2.18,
+          "result_at": "2026-10-07T16:56:27+07:00"
+        },
+        {
+          "coin_id": "stonk-3",
+          "symbol": "STONK",
+          "name": "STONK",
+          "action": "SELL",
+          "entry": 0.191637,
+          "sl": 0.19760789781222726,
+          "tp1": 0.18566610218777274,
+          "tp2": 0.1826806532816591,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 0.201222,
+          "result_at": "2026-10-07T16:56:27+07:00"
+        },
+        {
+          "coin_id": "curve-dao-token",
+          "symbol": "CRV",
+          "name": "Curve DAO",
+          "action": "SELL",
+          "entry": 0.364277,
+          "sl": 0.3687454645195695,
+          "tp1": 0.3598085354804305,
+          "tp2": 0.35757430322064576,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.348847,
+          "result_at": "2026-10-07T16:56:27+07:00"
+        },
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "SELL",
+          "entry": 0.239868,
+          "sl": 0.24454850397368558,
+          "tp1": 0.23518749602631442,
+          "tp2": 0.23284724403947166,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.234324,
+          "result_at": "2026-10-07T16:56:27+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "session": "MALAM",
+      "saved_at": "2026-10-07T16:56:28+07:00",
+      "signals": [
+        {
+          "coin_id": "bedrock-token",
+          "symbol": "BR",
+          "name": "Bedrock",
+          "action": "SELL",
+          "entry": 0.536481,
+          "sl": 0.5869252818397601,
+          "tp1": 0.4860367181602399,
+          "tp2": 0.46081457724035985,
+          "confidence": 76,
+          "result": "HIT TP1",
+          "result_price": 0.491181,
+          "result_at": "2026-10-08T17:08:46+07:00"
+        },
+        {
+          "coin_id": "injective-protocol",
+          "symbol": "INJ",
+          "name": "Injective",
+          "action": "SELL",
+          "entry": 7.27,
+          "sl": 7.507681598326068,
+          "tp1": 7.070703646904892,
+          "tp2": 6.971055470357339,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 7.45,
+          "result_at": "2026-10-08T17:08:46+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-08",
+      "session": "MALAM",
+      "saved_at": "2026-10-08T17:08:47+07:00",
+      "signals": [
+        {
+          "coin_id": "raydium",
+          "symbol": "RAY",
+          "name": "Raydium",
+          "action": "BUY",
+          "entry": 2.46,
+          "sl": 2.4032912742364756,
+          "tp1": 2.5167087257635243,
+          "tp2": 2.5450630886452865,
+          "confidence": 63,
+          "result": "HIT TP1",
+          "result_price": 2.4,
+          "result_at": "2026-10-09T17:10:19+07:00"
+        },
+        {
+          "coin_id": "celestia",
+          "symbol": "TIA",
+          "name": "Celestia",
+          "action": "BUY",
+          "entry": 0.48441,
+          "sl": 0.47381903470801373,
+          "tp1": 0.4950009652919863,
+          "tp2": 0.5002964479379794,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.499438,
+          "result_at": "2026-10-09T17:10:19+07:00"
+        },
+        {
+          "coin_id": "optimism",
+          "symbol": "OP",
+          "name": "Optimism",
+          "action": "BUY",
+          "entry": 0.123918,
+          "sl": 0.122134488092342,
+          "tp1": 0.12570151190765802,
+          "tp2": 0.126593267861487,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.12283,
+          "result_at": "2026-10-09T17:10:19+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-09",
+      "session": "MALAM",
+      "saved_at": "2026-10-09T17:10:20+07:00",
+      "signals": [
+        {
+          "coin_id": "akedo",
+          "symbol": "AKE",
+          "name": "Akedo",
+          "action": "SELL",
+          "entry": 0.02753578,
+          "sl": 0.02853494701987172,
+          "tp1": 0.026536612980128278,
+          "tp2": 0.026037029470192416,
+          "confidence": 63,
+          "result": "HIT TP1",
+          "result_price": 0.02642574,
+          "result_at": "2026-10-11T16:44:35+07:00"
+        },
+        {
+          "coin_id": "pudgy-penguins",
+          "symbol": "PENGU",
+          "name": "Pudgy Penguins",
+          "action": "SELL",
+          "entry": 0.00808667,
+          "sl": 0.008204002279904156,
+          "tp1": 0.007969337720095846,
+          "tp2": 0.007910671580143767,
+          "confidence": 63,
+          "result": "HIT TP1",
+          "result_price": 0.00838773,
+          "result_at": "2026-10-10T16:31:34+07:00"
+        },
+        {
+          "coin_id": "derive",
+          "symbol": "DRV",
+          "name": "Derive",
+          "action": "BUY",
+          "entry": 0.444878,
+          "sl": 0.4237737253475909,
+          "tp1": 0.4659822746524091,
+          "tp2": 0.4765344119786137,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.544768,
+          "result_at": "2026-10-10T16:31:34+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-10",
+      "session": "MALAM",
+      "saved_at": "2026-10-10T16:31:35+07:00",
+      "signals": [
+        {
+          "coin_id": "orca",
+          "symbol": "ORCA",
+          "name": "Orca",
+          "action": "BUY",
+          "entry": 2.44,
+          "sl": 2.3437160962789925,
+          "tp1": 2.517027122976806,
+          "tp2": 2.555540684465209,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 2.36,
+          "result_at": "2026-10-11T16:44:35+07:00"
+        },
+        {
+          "coin_id": "filecoin",
+          "symbol": "FIL",
+          "name": "Filecoin",
+          "action": "BUY",
+          "entry": 1.13,
+          "sl": 1.1018695670304344,
+          "tp1": 1.1581304329695654,
+          "tp2": 1.1721956494543482,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 1.1,
+          "result_at": "2026-10-11T16:44:35+07:00"
+        },
+        {
+          "coin_id": "optimism",
+          "symbol": "OP",
+          "name": "Optimism",
+          "action": "BUY",
+          "entry": 0.137059,
+          "sl": 0.13316771304709385,
+          "tp1": 0.14095028695290612,
+          "tp2": 0.1428959304293592,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.142439,
+          "result_at": "2026-10-11T16:44:35+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-11",
+      "session": "MALAM",
+      "saved_at": "2026-10-11T16:44:36+07:00",
+      "signals": [
+        {
+          "coin_id": "sonic-3",
+          "symbol": "S",
+          "name": "Sonic",
+          "action": "BUY",
+          "entry": 0.04875886,
+          "sl": 0.04727844776390768,
+          "tp1": 0.04994318978887386,
+          "tp2": 0.05053535468331079,
+          "confidence": 82,
+          "result": "HIT TP2",
+          "result_price": 0.05622,
+          "result_at": "2026-10-12T17:22:49+07:00"
+        },
+        {
+          "coin_id": "aerodrome-finance",
+          "symbol": "AERO",
+          "name": "Aerodrome Finance",
+          "action": "BUY",
+          "entry": 0.988655,
+          "sl": 0.9623078431775586,
+          "tp1": 1.0097327254579531,
+          "tp2": 1.0202715881869295,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 0.914853,
+          "result_at": "2026-10-12T17:22:49+07:00"
+        },
+        {
+          "coin_id": "optimism",
+          "symbol": "OP",
+          "name": "Optimism",
+          "action": "BUY",
+          "entry": 0.142439,
+          "sl": 0.13968052204825868,
+          "tp1": 0.14519747795174134,
+          "tp2": 0.14657671692761198,
+          "confidence": 63,
+          "result": "HIT TP1",
+          "result_price": 0.140679,
+          "result_at": "2026-10-12T17:22:49+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-12",
+      "session": "MALAM",
+      "saved_at": "2026-10-12T17:22:51+07:00",
+      "signals": [
+        {
+          "coin_id": "pons",
+          "symbol": "PONS",
+          "name": "Pons",
+          "action": "SELL",
+          "entry": 0.341973,
+          "sl": 0.35070950193202577,
+          "tp1": 0.3332364980679743,
+          "tp2": 0.3288682471019614,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.285189,
+          "result_at": "2026-10-13T17:12:53+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-13",
+      "session": "MALAM",
+      "saved_at": "2026-10-13T17:12:54+07:00",
+      "signals": [
+        {
+          "coin_id": "worldcoin-wld",
+          "symbol": "WLD",
+          "name": "Worldcoin",
+          "action": "SELL",
+          "entry": 0.508456,
+          "sl": 0.5199476726997394,
+          "tp1": 0.4969643273002607,
+          "tp2": 0.491218490950391,
+          "confidence": 63,
+          "result": "HIT TP1",
+          "result_price": 0.514287,
+          "result_at": "2026-10-14T15:27:43+07:00"
+        },
+        {
+          "coin_id": "plasma",
+          "symbol": "XPL",
+          "name": "Plasma",
+          "action": "SELL",
+          "entry": 0.08153,
+          "sl": 0.08309973771966656,
+          "tp1": 0.07996026228033346,
+          "tp2": 0.07917539342050017,
+          "confidence": 63,
+          "result": "HIT TP1",
+          "result_price": 0.082091,
+          "result_at": "2026-10-14T15:27:43+07:00"
+        },
+        {
+          "coin_id": "thorchain",
+          "symbol": "RUNE",
+          "name": "THORChain",
+          "action": "SELL",
+          "entry": 0.663375,
+          "sl": 0.672330518678993,
+          "tp1": 0.6562105850568057,
+          "tp2": 0.6526283775852085,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.667334,
+          "result_at": "2026-10-14T15:27:43+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "session": "MALAM",
+      "saved_at": "2026-10-14T21:22:42+07:00",
+      "signals": [
+        {
+          "coin_id": "fetch-ai",
+          "symbol": "FET",
+          "name": "Artificial Superintelligence Alliance",
+          "action": "SELL",
+          "entry": 0.206076,
+          "sl": 0.20976129359200615,
+          "tp1": 0.20239070640799386,
+          "tp2": 0.2005480596119908,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.19639,
+          "result_at": "2026-10-15T15:03:05+07:00"
+        },
+        {
+          "coin_id": "layerzero",
+          "symbol": "ZRO",
+          "name": "LayerZero",
+          "action": "SELL",
+          "entry": 1.91,
+          "sl": 1.9548490559578615,
+          "tp1": 1.8651509440421383,
+          "tp2": 1.8427264160632075,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 1.91,
+          "result_at": "2026-10-15T15:03:05+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-15",
+      "session": "MALAM",
+      "saved_at": "2026-10-15T21:00:12+07:00",
+      "signals": [
+        {
+          "coin_id": "spx6900",
+          "symbol": "SPX",
+          "name": "SPX6900",
+          "action": "SELL",
+          "entry": 0.335616,
+          "sl": 0.3451640730824886,
+          "tp1": 0.3279775415340092,
+          "tp2": 0.3241583123010138,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.349791,
+          "result_at": "2026-10-16T14:57:18+07:00"
+        },
+        {
+          "coin_id": "sui",
+          "symbol": "SUI",
+          "name": "Sui",
+          "action": "SELL",
+          "entry": 0.967343,
+          "sl": 0.9839449861815681,
+          "tp1": 0.9507410138184318,
+          "tp2": 0.9424400207276477,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 1.043,
+          "result_at": "2026-10-16T14:57:18+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "session": "MALAM",
+      "saved_at": "2026-10-16T20:47:05+07:00",
+      "signals": [
+        {
+          "coin_id": "optimism",
+          "symbol": "OP",
+          "name": "Optimism",
+          "action": "BUY",
+          "entry": 0.14225,
+          "sl": 0.13975687400736597,
+          "tp1": 0.144743125992634,
+          "tp2": 0.14598968898895098,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.136518,
+          "result_at": "2026-10-17T14:35:03+07:00"
+        },
+        {
+          "coin_id": "kamino",
+          "symbol": "KMNO",
+          "name": "Kamino",
+          "action": "BUY",
+          "entry": 0.03884151,
+          "sl": 0.03772723169289043,
+          "tp1": 0.03995578830710957,
+          "tp2": 0.04051292746066435,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.04090173,
+          "result_at": "2026-10-17T14:35:03+07:00"
+        },
+        {
+          "coin_id": "fetch-ai",
+          "symbol": "FET",
+          "name": "Artificial Superintelligence Alliance",
+          "action": "BUY",
+          "entry": 0.204712,
+          "sl": 0.2019967170752381,
+          "tp1": 0.2074272829247619,
+          "tp2": 0.20878492438714283,
+          "confidence": 63,
+          "result": "HIT TP1",
+          "result_price": 0.194939,
+          "result_at": "2026-10-17T14:35:03+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-17",
+      "session": "MALAM",
+      "saved_at": "2026-10-17T19:44:08+07:00",
+      "signals": [
+        {
+          "coin_id": "pons",
+          "symbol": "PONS",
+          "name": "Pons",
+          "action": "SELL",
+          "entry": 0.305867,
+          "sl": 0.31208707668450725,
+          "tp1": 0.29964692331549275,
+          "tp2": 0.29653688497323916,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.278315,
+          "result_at": "2026-10-18T14:49:57+07:00"
+        },
+        {
+          "coin_id": "sui",
+          "symbol": "SUI",
+          "name": "Sui",
+          "action": "SELL",
+          "entry": 0.997433,
+          "sl": 1.0064559856508837,
+          "tp1": 0.9884100143491164,
+          "tp2": 0.9838985215236745,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.977052,
+          "result_at": "2026-10-18T14:49:57+07:00"
+        },
+        {
+          "coin_id": "pudgy-penguins",
+          "symbol": "PENGU",
+          "name": "Pudgy Penguins",
+          "action": "SELL",
+          "entry": 0.0074884,
+          "sl": 0.007570868176660355,
+          "tp1": 0.007422425458671716,
+          "tp2": 0.007389438188007574,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.0074115,
+          "result_at": "2026-10-18T14:49:57+07:00"
+        },
+        {
+          "coin_id": "bitway",
+          "symbol": "BTW",
+          "name": "Bitway",
+          "action": "BUY",
+          "entry": 2.22,
+          "sl": 2.104723555897869,
+          "tp1": 2.312221155281705,
+          "tp2": 2.3583317329225575,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 2.44,
+          "result_at": "2026-10-18T14:49:57+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-18",
+      "session": "MALAM",
+      "saved_at": "2026-10-18T14:49:58+07:00",
+      "signals": [
+        {
+          "coin_id": "decentraland",
+          "symbol": "MANA",
+          "name": "Decentraland",
+          "action": "SELL",
+          "entry": 0.086156,
+          "sl": 0.08756117007282711,
+          "tp1": 0.08475082992717288,
+          "tp2": 0.08404824489075932,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.083819,
+          "result_at": "2026-10-19T15:33:51+07:00"
+        },
+        {
+          "coin_id": "optimism",
+          "symbol": "OP",
+          "name": "Optimism",
+          "action": "SELL",
+          "entry": 0.126185,
+          "sl": 0.12828048902502082,
+          "tp1": 0.12408951097497915,
+          "tp2": 0.12304176646246874,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.127347,
+          "result_at": "2026-10-19T15:33:51+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "session": "MALAM",
+      "saved_at": "2026-10-19T23:15:43+07:00",
+      "signals": [
+        {
+          "coin_id": "hash-2",
+          "symbol": "HASH",
+          "name": "Provenance Blockchain",
+          "action": "BUY",
+          "entry": 0.00842951,
+          "sl": 0.007691399974557022,
+          "tp1": 0.009019998020354381,
+          "tp2": 0.009315242030531573,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 0.00646955,
+          "result_at": "2026-10-20T15:15:26+07:00"
+        },
+        {
+          "coin_id": "injective-protocol",
+          "symbol": "INJ",
+          "name": "Injective",
+          "action": "BUY",
+          "entry": 8.59,
+          "sl": 8.438537074351796,
+          "tp1": 8.741462925648204,
+          "tp2": 8.817194388472307,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 8.54,
+          "result_at": "2026-10-20T15:15:26+07:00"
+        },
+        {
+          "coin_id": "grx-chain",
+          "symbol": "GRX",
+          "name": "GRX Chain",
+          "action": "SELL",
+          "entry": 17.41,
+          "sl": 20.218474716029068,
+          "tp1": 15.163220227176748,
+          "tp2": 14.039830340765121,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 20.99,
+          "result_at": "2026-10-20T15:15:26+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "session": "MALAM",
+      "saved_at": "2026-10-20T21:09:27+07:00",
+      "signals": [
+        {
+          "coin_id": "venice-token",
+          "symbol": "VVV",
+          "name": "Venice Token",
+          "action": "BUY",
+          "entry": 25.73,
+          "sl": 25.048702957284135,
+          "tp1": 26.27503763417269,
+          "tp2": 26.547556451259037,
+          "confidence": 69,
+          "result": "HIT TP1",
+          "result_price": 25.6,
+          "result_at": "2026-10-21T15:20:07+07:00"
+        },
+        {
+          "coin_id": "aave",
+          "symbol": "AAVE",
+          "name": "Aave",
+          "action": "BUY",
+          "entry": 153.72,
+          "sl": 151.5694920434021,
+          "tp1": 155.8705079565979,
+          "tp2": 156.9457619348968,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 155.93,
+          "result_at": "2026-10-21T15:20:07+07:00"
+        },
+        {
+          "coin_id": "collector-crypt",
+          "symbol": "CARDS",
+          "name": "Collector Crypt",
+          "action": "BUY",
+          "entry": 0.321514,
+          "sl": 0.30518606488078626,
+          "tp1": 0.3378419351192138,
+          "tp2": 0.34600590267882064,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.349633,
+          "result_at": "2026-10-21T15:20:07+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "session": "MALAM",
+      "saved_at": "2026-10-21T21:22:31+07:00",
+      "signals": [
+        {
+          "coin_id": "optimism",
+          "symbol": "OP",
+          "name": "Optimism",
+          "action": "SELL",
+          "entry": 0.128944,
+          "sl": 0.1307915711990139,
+          "tp1": 0.1270964288009861,
+          "tp2": 0.12617264320147914,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.121731,
+          "result_at": "2026-10-22T15:22:06+07:00"
+        },
+        {
+          "coin_id": "pyth-network",
+          "symbol": "PYTH",
+          "name": "Pyth Network",
+          "action": "BUY",
+          "entry": 0.079757,
+          "sl": 0.07853393896642076,
+          "tp1": 0.08098006103357923,
+          "tp2": 0.08159159155036885,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.074663,
+          "result_at": "2026-10-22T15:22:06+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-22",
+      "session": "MALAM",
+      "saved_at": "2026-10-22T21:23:07+07:00",
+      "signals": [
+        {
+          "coin_id": "kinesis-silver",
+          "symbol": "KAG",
+          "name": "Kinesis Silver",
+          "action": "SELL",
+          "entry": 55.71,
+          "sl": 56.41877196854873,
+          "tp1": 55.00122803145127,
+          "tp2": 54.64684204717691,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 54.3,
+          "result_at": "2026-10-23T15:18:28+07:00"
+        },
+        {
+          "coin_id": "spacex-bstocks-tokenized-stock",
+          "symbol": "SPCXB",
+          "name": "SpaceX (bStocks Tokenized Stock)",
+          "action": "SELL",
+          "entry": 151.4,
+          "sl": 153.4916548259064,
+          "tp1": 149.3083451740936,
+          "tp2": 148.2625177611404,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 148.58,
+          "result_at": "2026-10-23T15:18:28+07:00"
+        },
+        {
+          "coin_id": "arbitrum",
+          "symbol": "ARB",
+          "name": "Arbitrum",
+          "action": "SELL",
+          "entry": 0.184465,
+          "sl": 0.1873580709747446,
+          "tp1": 0.18157192902525537,
+          "tp2": 0.18012539353788307,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.181829,
+          "result_at": "2026-10-23T15:18:28+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-23",
+      "session": "MALAM",
+      "saved_at": "2026-10-23T21:06:24+07:00",
+      "signals": [
+        {
+          "coin_id": "dash",
+          "symbol": "DASH",
+          "name": "Dash",
+          "action": "BUY",
+          "entry": 54.03,
+          "sl": 53.061178481344456,
+          "tp1": 54.99882151865555,
+          "tp2": 55.48323227798332,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 51.52,
+          "result_at": "2026-10-24T14:56:02+07:00"
+        },
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "action": "SELL",
+          "entry": 0.052894,
+          "sl": 0.05385181691921308,
+          "tp1": 0.051936183080786916,
+          "tp2": 0.05145727462118038,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.04912316,
+          "result_at": "2026-10-24T14:56:02+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-24",
+      "session": "MALAM",
+      "saved_at": "2026-10-24T20:08:59+07:00",
+      "signals": [
+        {
+          "coin_id": "useless-3",
+          "symbol": "USELESS",
+          "name": "Useless Coin",
+          "action": "SELL",
+          "entry": 0.157818,
+          "sl": 0.1621093024053084,
+          "tp1": 0.15352669759469162,
+          "tp2": 0.15138104639203742,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.178496,
+          "result_at": "2026-10-25T15:10:25+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-25",
+      "session": "MALAM",
+      "saved_at": "2026-10-25T20:35:59+07:00",
+      "signals": [
+        {
+          "coin_id": "celestia",
+          "symbol": "TIA",
+          "name": "Celestia",
+          "action": "SELL",
+          "entry": 0.523477,
+          "sl": 0.5326905841707485,
+          "tp1": 0.5142634158292514,
+          "tp2": 0.5096566237438771,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 0.534904,
+          "result_at": "2026-10-26T15:36:06+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-26",
+      "session": "MALAM",
+      "saved_at": "2026-10-26T22:54:50+07:00",
+      "signals": [
+        {
+          "coin_id": "collector-crypt",
+          "symbol": "CARDS",
+          "name": "Collector Crypt",
+          "action": "BUY",
+          "entry": 0.325787,
+          "sl": 0.31879570529082146,
+          "tp1": 0.3327782947091785,
+          "tp2": 0.3362739420637678,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.292736,
+          "result_at": "2026-10-27T15:42:48+07:00"
+        },
+        {
+          "coin_id": "sonic-3",
+          "symbol": "S",
+          "name": "Sonic",
+          "action": "SELL",
+          "entry": 0.04653924,
+          "sl": 0.04712762715277074,
+          "tp1": 0.045950852847229266,
+          "tp2": 0.045656659270843905,
+          "confidence": 63,
+          "result": "HIT TP1",
+          "result_price": 0.0463124,
+          "result_at": "2026-10-27T15:42:48+07:00"
+        },
+        {
+          "coin_id": "beam-2",
+          "symbol": "BEAM",
+          "name": "Beam",
+          "action": "BUY",
+          "entry": 0.00341947,
+          "sl": 0.003292729995950376,
+          "tp1": 0.0035208620032396993,
+          "tp2": 0.003571558004859549,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.00323533,
+          "result_at": "2026-10-27T15:42:48+07:00"
+        },
+        {
+          "coin_id": "ecash",
+          "symbol": "XEC",
+          "name": "eCash",
+          "action": "BUY",
+          "entry": 7.07e-06,
+          "sl": 6.9500455646805444e-06,
+          "tp1": 7.189954435319456e-06,
+          "tp2": 7.249931652979184e-06,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 6.86e-06,
+          "result_at": "2026-10-27T15:42:48+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "session": "MALAM",
+      "saved_at": "2026-10-27T22:10:29+07:00",
+      "signals": [
+        {
+          "coin_id": "pump-fun",
+          "symbol": "PUMP",
+          "name": "Pump.fun",
+          "action": "SELL",
+          "entry": 0.00422317,
+          "sl": 0.004296732172411888,
+          "tp1": 0.004149607827588112,
+          "tp2": 0.004112826741382169,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.00435345,
+          "result_at": "2026-10-28T16:22:58+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-28",
+      "session": "MALAM",
+      "saved_at": "2026-10-28T16:22:59+07:00",
+      "signals": [
+        {
+          "coin_id": "pepe",
+          "symbol": "PEPE",
+          "name": "Pepe",
+          "action": "BUY",
+          "entry": 4.97e-06,
+          "sl": 4.813177844643246e-06,
+          "tp1": 5.095457724285403e-06,
+          "tp2": 5.158186586428104e-06,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 5.04e-06,
+          "result_at": "2026-10-29T16:30:15+07:00"
+        },
+        {
+          "coin_id": "dgrid-ai",
+          "symbol": "DGAI",
+          "name": "DGrid AI",
+          "action": "SELL",
+          "entry": 0.789703,
+          "sl": 0.8006335891363174,
+          "tp1": 0.7809585286909462,
+          "tp2": 0.7765862930364191,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.783502,
+          "result_at": "2026-10-29T16:30:15+07:00"
+        },
+        {
+          "coin_id": "circle-internet-group-bstock",
+          "symbol": "CRCLB",
+          "name": "Circle Internet Group (bStocks Tokenized Stock)",
+          "action": "BUY",
+          "entry": 82.09,
+          "sl": 81.45849357035682,
+          "tp1": 82.72150642964318,
+          "tp2": 83.03725964446478,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 79.59,
+          "result_at": "2026-10-29T16:30:15+07:00"
+        },
+        {
+          "coin_id": "cap-4",
+          "symbol": "CAP",
+          "name": "Cap",
+          "action": "SELL",
+          "entry": 0.088661,
+          "sl": 0.09187859072084636,
+          "tp1": 0.08544340927915364,
+          "tp2": 0.08383461391873047,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.072996,
+          "result_at": "2026-10-29T16:30:15+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "session": "MALAM",
+      "saved_at": "2026-10-29T16:30:16+07:00",
+      "signals": [
+        {
+          "coin_id": "worldcoin-wld",
+          "symbol": "WLD",
+          "name": "Worldcoin",
+          "action": "SELL",
+          "entry": 0.419044,
+          "sl": 0.42626487761251936,
+          "tp1": 0.4118231223874807,
+          "tp2": 0.40821268358122104,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.397223,
+          "result_at": "2026-10-30T16:41:54+07:00"
+        },
+        {
+          "coin_id": "aptos",
+          "symbol": "APT",
+          "name": "Aptos",
+          "action": "SELL",
+          "entry": 0.664263,
+          "sl": 0.6759351828432683,
+          "tp1": 0.6525908171567318,
+          "tp2": 0.6467547257350977,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.613735,
+          "result_at": "2026-10-30T16:41:54+07:00"
+        },
+        {
+          "coin_id": "layerzero",
+          "symbol": "ZRO",
+          "name": "LayerZero",
+          "action": "SELL",
+          "entry": 1.63,
+          "sl": 1.6630246912997835,
+          "tp1": 1.5969753087002163,
+          "tp2": 1.5804629630503246,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 1.68,
+          "result_at": "2026-10-30T16:41:54+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-31",
+      "session": "MALAM",
+      "saved_at": "2026-10-31T16:21:38+07:00",
+      "signals": [
+        {
+          "coin_id": "pepe",
+          "symbol": "PEPE",
+          "name": "Pepe",
+          "action": "BUY",
+          "entry": 5.11e-06,
+          "sl": 4.931313545739981e-06,
+          "tp1": 5.252949163408016e-06,
+          "tp2": 5.324423745112024e-06,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 4.99e-06,
+          "result_at": "2026-11-01T17:10:15+07:00"
+        },
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "action": "SELL",
+          "entry": 0.04325966,
+          "sl": 0.04384466163662364,
+          "tp1": 0.042674658363376354,
+          "tp2": 0.04238215754506454,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.04391755,
+          "result_at": "2026-11-01T17:10:15+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-01",
+      "session": "MALAM",
+      "saved_at": "2026-11-01T17:10:16+07:00",
+      "signals": [
+        {
+          "coin_id": "layerzero",
+          "symbol": "ZRO",
+          "name": "LayerZero",
+          "action": "BUY",
+          "entry": 1.85,
+          "sl": 1.816535496469872,
+          "tp1": 1.8834645035301283,
+          "tp2": 1.9001967552951924,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 1.76,
+          "result_at": "2026-11-02T17:39:06+07:00"
+        },
+        {
+          "coin_id": "pons",
+          "symbol": "PONS",
+          "name": "Pons",
+          "action": "BUY",
+          "entry": 0.244986,
+          "sl": 0.24047239344112994,
+          "tp1": 0.24949960655887007,
+          "tp2": 0.2517564098383051,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.229071,
+          "result_at": "2026-11-02T17:39:06+07:00"
+        },
+        {
+          "coin_id": "lighter",
+          "symbol": "LIT",
+          "name": "Lighter",
+          "action": "BUY",
+          "entry": 3.25,
+          "sl": 3.18321368404172,
+          "tp1": 3.31678631595828,
+          "tp2": 3.3501794739374198,
+          "confidence": 76,
+          "result": "HIT TP1",
+          "result_price": 3.13,
+          "result_at": "2026-11-02T17:39:06+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "session": "MALAM",
+      "saved_at": "2026-11-02T17:39:07+07:00",
+      "signals": [
+        {
+          "coin_id": "1inch",
+          "symbol": "1INCH",
+          "name": "1INCH",
+          "action": "SELL",
+          "entry": 0.080909,
+          "sl": 0.08163898592256351,
+          "tp1": 0.08017901407743648,
+          "tp2": 0.07981402111615472,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.079736,
+          "result_at": "2026-11-03T17:30:51+07:00"
+        },
+        {
+          "coin_id": "pancakeswap-token",
+          "symbol": "CAKE",
+          "name": "PancakeSwap",
+          "action": "SELL",
+          "entry": 1.88,
+          "sl": 1.8971290047520804,
+          "tp1": 1.8628709952479194,
+          "tp2": 1.8543064928718793,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 1.84,
+          "result_at": "2026-11-03T17:30:51+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "session": "MALAM",
+      "saved_at": "2026-11-03T17:30:52+07:00",
+      "signals": [
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "SELL",
+          "entry": 0.169555,
+          "sl": 0.17195997992507414,
+          "tp1": 0.16715002007492588,
+          "tp2": 0.1659475301123888,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 0.183379,
+          "result_at": "2026-11-04T17:34:03+07:00"
+        },
+        {
+          "coin_id": "quack-ai",
+          "symbol": "Q",
+          "name": "Quack AI",
+          "action": "BUY",
+          "entry": 0.02848111,
+          "sl": 0.02725889513089511,
+          "tp1": 0.029703324869104892,
+          "tp2": 0.030314432303657338,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.02873706,
+          "result_at": "2026-11-04T17:34:03+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "session": "MALAM",
+      "saved_at": "2026-11-04T17:34:04+07:00",
+      "signals": [
+        {
+          "coin_id": "beam-2",
+          "symbol": "BEAM",
+          "name": "Beam",
+          "action": "BUY",
+          "entry": 0.00426945,
+          "sl": 0.004063930964667809,
+          "tp1": 0.004433865228265754,
+          "tp2": 0.00451607284239863,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.00441346,
+          "result_at": "2026-11-05T17:27:11+07:00"
+        },
+        {
+          "coin_id": "spacex-bstocks-tokenized-stock",
+          "symbol": "SPCXB",
+          "name": "SpaceX (bStocks Tokenized Stock)",
+          "action": "SELL",
+          "entry": 136.39,
+          "sl": 138.13397689559454,
+          "tp1": 134.64602310440543,
+          "tp2": 133.77403465660817,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 134.55,
+          "result_at": "2026-11-05T17:27:11+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "session": "MALAM",
+      "saved_at": "2026-11-05T17:27:12+07:00",
+      "signals": [
+        {
+          "coin_id": "cap-4",
+          "symbol": "CAP",
+          "name": "Cap",
+          "action": "BUY",
+          "entry": 0.098926,
+          "sl": 0.09580683793047022,
+          "tp1": 0.10204516206952978,
+          "tp2": 0.10360474310429467,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.101743,
+          "result_at": "2026-11-06T17:28:26+07:00"
+        },
+        {
+          "coin_id": "official-trump",
+          "symbol": "TRUMP",
+          "name": "Official Trump",
+          "action": "SELL",
+          "entry": 1.27,
+          "sl": 1.2994945465399037,
+          "tp1": 1.2405054534600963,
+          "tp2": 1.2257581801901445,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 1.21,
+          "result_at": "2026-11-06T17:28:26+07:00"
+        },
+        {
+          "coin_id": "dgrid-ai",
+          "symbol": "DGAI",
+          "name": "DGrid AI",
+          "action": "BUY",
+          "entry": 0.85252,
+          "sl": 0.8209421018057356,
+          "tp1": 0.8840978981942643,
+          "tp2": 0.8998868472913965,
+          "confidence": 82,
+          "result": "HIT SL",
+          "result_price": 0.772499,
+          "result_at": "2026-11-06T17:28:26+07:00"
+        },
+        {
+          "coin_id": "collector-crypt",
+          "symbol": "CARDS",
+          "name": "Collector Crypt",
+          "action": "BUY",
+          "entry": 0.29178,
+          "sl": 0.27614970743847395,
+          "tp1": 0.307410292561526,
+          "tp2": 0.315225438842289,
+          "confidence": 69,
+          "result": "HIT TP1",
+          "result_price": 0.224609,
+          "result_at": "2026-11-06T17:28:26+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-07",
+      "session": "MALAM",
+      "saved_at": "2026-11-07T16:41:14+07:00",
+      "signals": [
+        {
+          "coin_id": "official-trump",
+          "symbol": "TRUMP",
+          "name": "Official Trump",
+          "action": "SELL",
+          "entry": 1.18,
+          "sl": 1.1999644453164868,
+          "tp1": 1.1640284437468105,
+          "tp2": 1.1560426656202156,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 1.17,
+          "result_at": "2026-11-08T16:55:40+07:00"
+        },
+        {
+          "coin_id": "worldcoin-wld",
+          "symbol": "WLD",
+          "name": "Worldcoin",
+          "action": "SELL",
+          "entry": 0.337214,
+          "sl": 0.342098317997159,
+          "tp1": 0.3333065456022728,
+          "tp2": 0.3313528184034092,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.327514,
+          "result_at": "2026-11-08T16:55:40+07:00"
+        },
+        {
+          "coin_id": "pearl-2",
+          "symbol": "PEARL",
+          "name": "Pearl",
+          "action": "BUY",
+          "entry": 1.78,
+          "sl": 1.7446841647708464,
+          "tp1": 1.8153158352291536,
+          "tp2": 1.8329737528437302,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 1.78,
+          "result_at": "2026-11-08T16:55:40+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "session": "MALAM",
+      "saved_at": "2026-11-09T17:59:26+07:00",
+      "signals": [
+        {
+          "coin_id": "arbitrum",
+          "symbol": "ARB",
+          "name": "Arbitrum",
+          "action": "BUY",
+          "entry": 0.177185,
+          "sl": 0.17403633039243593,
+          "tp1": 0.18033366960756408,
+          "tp2": 0.1819080044113461,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.165241,
+          "result_at": "2026-11-10T17:50:09+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "session": "MALAM",
+      "saved_at": "2026-11-11T17:26:42+07:00",
+      "signals": [
+        {
+          "coin_id": "meteora",
+          "symbol": "MET",
+          "name": "Meteora",
+          "action": "SELL",
+          "entry": 0.299131,
+          "sl": 0.30342401762847954,
+          "tp1": 0.2948379823715204,
+          "tp2": 0.29269147355728065,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.289484,
+          "result_at": "2026-11-12T17:43:43+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "session": "MALAM",
+      "saved_at": "2026-11-12T17:43:44+07:00",
+      "signals": [
+        {
+          "coin_id": "injective-protocol",
+          "symbol": "INJ",
+          "name": "Injective",
+          "action": "SELL",
+          "entry": 7.5,
+          "sl": 7.6251021384840705,
+          "tp1": 7.3748978615159295,
+          "tp2": 7.312346792273894,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 7.55,
+          "result_at": "2026-11-13T17:39:03+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "session": "MALAM",
+      "saved_at": "2026-11-13T17:39:04+07:00",
+      "signals": [
+        {
+          "coin_id": "apenft",
+          "symbol": "NFT",
+          "name": "AINFT",
+          "action": "SELL",
+          "entry": 1.97368e-07,
+          "sl": 2.0096258632442636e-07,
+          "tp1": 1.9377341367557364e-07,
+          "tp2": 1.9197612051336045e-07,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 1.90599e-07,
+          "result_at": "2026-11-15T17:28:25+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "session": "MALAM",
+      "saved_at": "2026-11-14T16:52:18+07:00",
+      "signals": [
+        {
+          "coin_id": "pieverse",
+          "symbol": "PIEVERSE",
+          "name": "Pieverse",
+          "action": "BUY",
+          "entry": 1.85,
+          "sl": 1.7596861846612262,
+          "tp1": 1.940313815338774,
+          "tp2": 1.985470723008161,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 1.9,
+          "result_at": "2026-11-15T17:28:25+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "session": "MALAM",
+      "saved_at": "2026-11-16T17:44:06+07:00",
+      "signals": [
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "action": "SELL",
+          "entry": 0.03393899,
+          "sl": 0.03461812937102511,
+          "tp1": 0.03339567850317992,
+          "tp2": 0.033124022754769875,
+          "confidence": 69,
+          "result": "HIT TP1",
+          "result_price": 0.03422683,
+          "result_at": "2026-11-17T18:32:25+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "session": "MALAM",
+      "saved_at": "2026-11-17T18:32:26+07:00",
+      "signals": [
+        {
+          "coin_id": "backpack",
+          "symbol": "BP",
+          "name": "Backpack",
+          "action": "BUY",
+          "entry": 1.06,
+          "sl": 0.9888755352998039,
+          "tp1": 1.1311244647001961,
+          "tp2": 1.1666866970502943,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 0.938818,
+          "result_at": "2026-11-19T18:13:41+07:00"
+        },
+        {
+          "coin_id": "terra-luna",
+          "symbol": "LUNC",
+          "name": "Terra Luna Classic",
+          "action": "BUY",
+          "entry": 4.063e-05,
+          "sl": 3.931965134819395e-05,
+          "tp1": 4.1940348651806056e-05,
+          "tp2": 4.259552297770908e-05,
+          "confidence": 82,
+          "result": "HIT TP1",
+          "result_price": 3.907e-05,
+          "result_at": "2026-11-18T18:14:47+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "session": "MALAM",
+      "saved_at": "2026-11-18T18:14:49+07:00",
+      "signals": [
+        {
+          "coin_id": "aster-2",
+          "symbol": "ASTER",
+          "name": "Aster",
+          "action": "SELL",
+          "entry": 0.547951,
+          "sl": 0.5586526644271534,
+          "tp1": 0.5372493355728465,
+          "tp2": 0.5318985033592697,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.519022,
+          "result_at": "2026-11-19T18:13:41+07:00"
+        },
+        {
+          "coin_id": "aptos",
+          "symbol": "APT",
+          "name": "Aptos",
+          "action": "SELL",
+          "entry": 0.437349,
+          "sl": 0.44399724474289215,
+          "tp1": 0.4320304042056862,
+          "tp2": 0.42937110630852937,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.43177,
+          "result_at": "2026-11-19T18:13:41+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "session": "MALAM",
+      "saved_at": "2026-11-19T18:13:42+07:00",
+      "signals": [
+        {
+          "coin_id": "aster-2",
+          "symbol": "ASTER",
+          "name": "Aster",
+          "action": "SELL",
+          "entry": 0.519022,
+          "sl": 0.5270229281028219,
+          "tp1": 0.5126212575177425,
+          "tp2": 0.5094208862766136,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.506659,
+          "result_at": "2026-11-20T17:59:09+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "session": "MALAM",
+      "saved_at": "2026-11-20T17:59:10+07:00",
+      "signals": [
+        {
+          "coin_id": "pudgy-penguins",
+          "symbol": "PENGU",
+          "name": "Pudgy Penguins",
+          "action": "SELL",
+          "entry": 0.00449333,
+          "sl": 0.004560263244233288,
+          "tp1": 0.004426396755766712,
+          "tp2": 0.004392930133650068,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.00418454,
+          "result_at": "2026-11-21T17:43:22+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "session": "MALAM",
+      "saved_at": "2026-11-21T17:43:23+07:00",
+      "signals": [
+        {
+          "coin_id": "o1-exchange",
+          "symbol": "O",
+          "name": "o1.exchange",
+          "action": "BUY",
+          "entry": 0.588819,
+          "sl": 0.5722893399316933,
+          "tp1": 0.6020427280546453,
+          "tp2": 0.608654592081968,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.592386,
+          "result_at": "2026-11-22T17:48:50+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "session": "MALAM",
+      "saved_at": "2026-11-22T17:48:51+07:00",
+      "signals": [
+        {
+          "coin_id": "dgrid-ai",
+          "symbol": "DGAI",
+          "name": "DGrid AI",
+          "action": "BUY",
+          "entry": 0.850243,
+          "sl": 0.8293179027056298,
+          "tp1": 0.8711680972943702,
+          "tp2": 0.8816306459415553,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 1.0,
+          "result_at": "2026-11-23T18:55:37+07:00"
+        },
+        {
+          "coin_id": "celestia",
+          "symbol": "TIA",
+          "name": "Celestia",
+          "action": "BUY",
+          "entry": 0.339579,
+          "sl": 0.3334307162240298,
+          "tp1": 0.34572728377597023,
+          "tp2": 0.3488014256639553,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 0.337973,
+          "result_at": "2026-11-23T18:55:37+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "session": "MALAM",
+      "saved_at": "2026-11-23T18:55:39+07:00",
+      "signals": [
+        {
+          "coin_id": "terra-luna",
+          "symbol": "LUNC",
+          "name": "Terra Luna Classic",
+          "action": "BUY",
+          "entry": 4.229e-05,
+          "sl": 4.154065260861732e-05,
+          "tp1": 4.303934739138269e-05,
+          "tp2": 4.341402108707403e-05,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 4.444e-05,
+          "result_at": "2026-11-24T20:21:16+07:00"
+        },
+        {
+          "coin_id": "venice-token",
+          "symbol": "VVV",
+          "name": "Venice Token",
+          "action": "BUY",
+          "entry": 25.99,
+          "sl": 25.569424995358276,
+          "tp1": 26.41057500464172,
+          "tp2": 26.620862506962585,
+          "confidence": 63,
+          "result": "HIT TP1",
+          "result_price": 25.5,
+          "result_at": "2026-11-24T20:21:16+07:00"
+        },
+        {
+          "coin_id": "plasma",
+          "symbol": "XPL",
+          "name": "Plasma",
+          "action": "BUY",
+          "entry": 0.0466004,
+          "sl": 0.04610595486275438,
+          "tp1": 0.04709484513724562,
+          "tp2": 0.04734206770586843,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.04461547,
+          "result_at": "2026-11-24T20:21:16+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "session": "MALAM",
+      "saved_at": "2026-11-24T20:21:17+07:00",
+      "signals": [
+        {
+          "coin_id": "jito-governance-token",
+          "symbol": "JTO",
+          "name": "Jito",
+          "action": "SELL",
+          "entry": 0.234119,
+          "sl": 0.23842791831700985,
+          "tp1": 0.22981008168299014,
+          "tp2": 0.2276556225244852,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.224695,
+          "result_at": "2026-11-25T19:14:30+07:00"
+        },
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "SELL",
+          "entry": 0.097793,
+          "sl": 0.09973663683795157,
+          "tp1": 0.09584936316204844,
+          "tp2": 0.09487754474307265,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.094202,
+          "result_at": "2026-11-25T19:14:30+07:00"
+        },
+        {
+          "coin_id": "worldcoin-wld",
+          "symbol": "WLD",
+          "name": "Worldcoin",
+          "action": "SELL",
+          "entry": 0.230139,
+          "sl": 0.23468785064862546,
+          "tp1": 0.22559014935137456,
+          "tp2": 0.22331572402706182,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.228767,
+          "result_at": "2026-11-25T19:14:30+07:00"
+        },
+        {
+          "coin_id": "pudgy-penguins",
+          "symbol": "PENGU",
+          "name": "Pudgy Penguins",
+          "action": "SELL",
+          "entry": 0.00421442,
+          "sl": 0.004289120787006273,
+          "tp1": 0.004139719212993727,
+          "tp2": 0.0041023688194905894,
+          "confidence": 69,
+          "result": "HIT TP1",
+          "result_price": 0.00411748,
+          "result_at": "2026-11-25T19:14:30+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "session": "MALAM",
+      "saved_at": "2026-11-25T19:14:31+07:00",
+      "signals": [
+        {
+          "coin_id": "dogwifcoin",
+          "symbol": "WIF",
+          "name": "dogwifhat",
+          "action": "SELL",
+          "entry": 0.118855,
+          "sl": 0.12070614108270843,
+          "tp1": 0.11737408713383327,
+          "tp2": 0.11663363070074989,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.133501,
+          "result_at": "2026-11-26T18:58:16+07:00"
+        },
+        {
+          "coin_id": "axie-infinity",
+          "symbol": "AXS",
+          "name": "Axie Infinity",
+          "action": "SELL",
+          "entry": 0.609133,
+          "sl": 0.6183799486254813,
+          "tp1": 0.601735441099615,
+          "tp2": 0.5980366616494225,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.642966,
+          "result_at": "2026-11-26T18:58:16+07:00"
+        },
+        {
+          "coin_id": "pudgy-penguins",
+          "symbol": "PENGU",
+          "name": "Pudgy Penguins",
+          "action": "SELL",
+          "entry": 0.00411748,
+          "sl": 0.004191570076408383,
+          "tp1": 0.004058207938873294,
+          "tp2": 0.004028571908309941,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.00445296,
+          "result_at": "2026-11-26T18:58:16+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "session": "MALAM",
+      "saved_at": "2026-11-26T18:58:17+07:00",
+      "signals": [
+        {
+          "coin_id": "derive",
+          "symbol": "DRV",
+          "name": "Derive",
+          "action": "BUY",
+          "entry": 0.359948,
+          "sl": 0.35148458599218163,
+          "tp1": 0.36841141400781835,
+          "tp2": 0.3726431210117276,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.384935,
+          "result_at": "2026-11-27T18:50:43+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "session": "MALAM",
+      "saved_at": "2026-11-27T18:50:43+07:00",
+      "signals": [
+        {
+          "coin_id": "quack-ai",
+          "symbol": "Q",
+          "name": "Quack AI",
+          "action": "BUY",
+          "entry": 0.0274091,
+          "sl": 0.026916041324209113,
+          "tp1": 0.027902158675790885,
+          "tp2": 0.028148688013686328,
+          "confidence": 82,
+          "result": "HIT SL",
+          "result_price": 0.0247361,
+          "result_at": "2026-11-28T18:26:09+07:00"
+        },
+        {
+          "coin_id": "sei-network",
+          "symbol": "SEI",
+          "name": "Sei",
+          "action": "BUY",
+          "entry": 0.03924613,
+          "sl": 0.03858405272162153,
+          "tp1": 0.03990820727837847,
+          "tp2": 0.0402392459175677,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.0378143,
+          "result_at": "2026-11-28T18:26:09+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "session": "MALAM",
+      "saved_at": "2026-11-28T18:26:09+07:00",
+      "signals": [
+        {
+          "coin_id": "sky",
+          "symbol": "SKY",
+          "name": "Sky",
+          "action": "BUY",
+          "entry": 0.050781,
+          "sl": 0.04950306248793686,
+          "tp1": 0.05205893751206314,
+          "tp2": 0.052697906268094716,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.04475367,
+          "result_at": "2026-11-29T18:36:54+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "session": "MALAM",
+      "saved_at": "2026-11-29T18:36:55+07:00",
+      "signals": [
+        {
+          "coin_id": "lido-dao",
+          "symbol": "LDO",
+          "name": "Lido DAO",
+          "action": "BUY",
+          "entry": 0.242277,
+          "sl": 0.23906796278088582,
+          "tp1": 0.24530246658961244,
+          "tp2": 0.24681519988441866,
+          "confidence": 82,
+          "result": "HIT SL",
+          "result_price": 0.234541,
+          "result_at": "2026-11-30T20:01:50+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "session": "MALAM",
+      "saved_at": "2026-11-30T20:01:51+07:00",
+      "signals": [
+        {
+          "coin_id": "dogwifcoin",
+          "symbol": "WIF",
+          "name": "dogwifhat",
+          "action": "BUY",
+          "entry": 0.138596,
+          "sl": 0.13643524751253572,
+          "tp1": 0.14062141630924965,
+          "tp2": 0.1416341244638745,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.13888,
+          "result_at": "2026-12-02T03:33:32+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "session": "PAGI",
+      "saved_at": "2026-12-02T03:33:33+07:00",
+      "signals": [
+        {
+          "coin_id": "semicon-bull-3x-etf-bstocks-tokenized-stock",
+          "symbol": "SOXLB",
+          "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
+          "action": "BUY",
+          "entry": 45.93,
+          "sl": 44.58346126828249,
+          "tp1": 47.27653873171751,
+          "tp2": 47.949808097576266,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 42.97,
+          "result_at": "2026-12-03T08:43:52+07:00"
+        },
+        {
+          "coin_id": "pudgy-penguins",
+          "symbol": "PENGU",
+          "name": "Pudgy Penguins",
+          "action": "BUY",
+          "entry": 0.00449755,
+          "sl": 0.004460622966316164,
+          "tp1": 0.004534477033683836,
+          "tp2": 0.0045529405505257544,
+          "confidence": 63,
+          "result": "HIT SL",
+          "result_price": 0.00445011,
+          "result_at": "2026-12-03T08:43:52+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "session": "PAGI",
+      "saved_at": "2026-12-03T08:43:53+07:00",
+      "signals": [
+        {
+          "coin_id": "spacex-bstocks-tokenized-stock",
+          "symbol": "SPCXB",
+          "name": "SpaceX (bStocks Tokenized Stock)",
+          "action": "BUY",
+          "entry": 140.23,
+          "sl": 139.04650893290722,
+          "tp1": 141.41349106709276,
+          "tp2": 142.00523660063914,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 136.2,
+          "result_at": "2026-12-04T10:57:51+07:00"
+        },
+        {
+          "coin_id": "useless-3",
+          "symbol": "USELESS",
+          "name": "Useless Coin",
+          "action": "BUY",
+          "entry": 0.100033,
+          "sl": 0.09721501345659986,
+          "tp1": 0.10285098654340014,
+          "tp2": 0.1042599798151002,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.081524,
+          "result_at": "2026-12-04T10:57:51+07:00"
+        },
+        {
+          "coin_id": "dgrid-ai",
+          "symbol": "DGAI",
+          "name": "DGrid AI",
+          "action": "SELL",
+          "entry": 0.863166,
+          "sl": 0.8752337275894286,
+          "tp1": 0.8510982724105713,
+          "tp2": 0.8450644086158571,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.867574,
+          "result_at": "2026-12-04T10:57:51+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "session": "PAGI",
+      "saved_at": "2026-12-05T00:45:44+07:00",
+      "signals": [
+        {
+          "coin_id": "fetch-ai",
+          "symbol": "FET",
+          "name": "Artificial Superintelligence Alliance",
+          "action": "SELL",
+          "entry": 0.111406,
+          "sl": 0.11419108355632672,
+          "tp1": 0.10862091644367329,
+          "tp2": 0.10722837466550993,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.096059,
+          "result_at": "2026-12-05T18:34:44+07:00"
+        },
+        {
+          "coin_id": "aero",
+          "symbol": "AERO",
+          "name": "Aero",
+          "action": "SELL",
+          "entry": 0.350346,
+          "sl": 0.3603573880172403,
+          "tp1": 0.3423368895862077,
+          "tp2": 0.3383323343793116,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.300861,
+          "result_at": "2026-12-05T18:34:44+07:00"
+        },
+        {
+          "coin_id": "near",
+          "symbol": "NEAR",
+          "name": "NEAR Protocol",
+          "action": "SELL",
+          "entry": 3.2,
+          "sl": 3.2938726069878195,
+          "tp1": 3.106127393012181,
+          "tp2": 3.0591910895182717,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 2.76,
+          "result_at": "2026-12-05T18:34:44+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "session": "MALAM",
+      "saved_at": "2026-12-05T18:34:46+07:00",
+      "signals": [
+        {
+          "coin_id": "optimism",
+          "symbol": "OP",
+          "name": "Optimism",
+          "action": "SELL",
+          "entry": 0.061135,
+          "sl": 0.0636589294651341,
+          "tp1": 0.059115856427892716,
+          "tp2": 0.058106284641839076,
+          "confidence": 63,
+          "result": "HIT TP2",
+          "result_price": 0.064434,
+          "result_at": "2026-12-06T18:29:30+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "session": "MALAM",
+      "saved_at": "2026-12-06T18:29:31+07:00",
+      "signals": [
+        {
+          "coin_id": "monad",
+          "symbol": "MON",
+          "name": "Monad",
+          "action": "SELL",
+          "entry": 0.00749579,
+          "sl": 0.007691003840837913,
+          "tp1": 0.007300576159162086,
+          "tp2": 0.007202969238743129,
+          "confidence": 63
+        },
+        {
+          "coin_id": "near",
+          "symbol": "NEAR",
+          "name": "NEAR Protocol",
+          "action": "BUY",
+          "entry": 2.94,
+          "sl": 2.8632415836046285,
+          "tp1": 3.0167584163953713,
+          "tp2": 3.055137624593057,
+          "confidence": 69
+        },
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "BUY",
+          "entry": 0.091313,
+          "sl": 0.08923606968614976,
+          "tp1": 0.09338993031385025,
+          "tp2": 0.09442839547077536,
+          "confidence": 69
+        }
+      ]
+    }
+  ]
+}
